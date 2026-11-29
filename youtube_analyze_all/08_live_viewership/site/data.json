@@ -1,28 +1,28 @@
 {
   "meta": {
-    "fetched_at": "2026-11-29T02:06:28.962191+00:00",
-    "n_snapshots": 155332,
+    "fetched_at": "2026-11-29T02:16:48.530751+00:00",
+    "n_snapshots": 155347,
     "n_members": 15,
     "span": [
       "2026-08-12T05:55:39.176Z",
-      "2026-11-29T02:06:28.962191+00:00"
+      "2026-11-29T02:16:48.530751+00:00"
     ],
     "interval_min": 10,
     "source": "Chzzk 비공식 API (channels + polling live-status)",
     "note": "동시시청자는 소급 수집 불가. 이 파일은 계속 자라는 시계열이다."
   },
   "coverage": {
-    "n_snapshots": 142603,
-    "n_timepoints": 12045,
-    "span_hours": 2612.18,
-    "observed_hours": 2067.69,
+    "n_snapshots": 142617,
+    "n_timepoints": 12046,
+    "span_hours": 2612.35,
+    "observed_hours": 2067.87,
     "coverage_ratio": 0.792,
     "largest_gap_hours": 11.3,
-    "n_live_rows": 31934,
+    "n_live_rows": 31935,
     "members": 14,
     "members_tracked": 14,
     "first": "2026-08-12T05:55:39.176000+00:00",
-    "last": "2026-11-29T02:06:28.962191+00:00"
+    "last": "2026-11-29T02:16:48.530751+00:00"
   },
   "enough_coverage": true,
   "members": [
@@ -31,23 +31,23 @@
       "name_ko": "토키노 메리",
       "name_en": "Tokino Mary",
       "unit": "ABYSS",
-      "followers": 188026,
-      "follower_delta": 146818,
-      "follower_per_day": 3194.0,
+      "followers": 188028,
+      "follower_delta": 146820,
+      "follower_per_day": 3193.6,
       "n_sessions": 42,
       "n_live_points": 1085,
       "peak_ccu": 79149,
       "avg_ccu": 12255,
-      "ccu_per_1k_followers": 420.95
+      "ccu_per_1k_followers": 420.94
     },
     {
       "rank": 2,
       "name_ko": "코가네 랑",
       "name_en": "Cogane Rang",
       "unit": "ABYSS",
-      "followers": 149035,
-      "follower_delta": 108867,
-      "follower_per_day": 2368.4,
+      "followers": 149036,
+      "follower_delta": 108868,
+      "follower_per_day": 2368.0,
       "n_sessions": 44,
       "n_live_points": 1346,
       "peak_ccu": 67950,
@@ -59,23 +59,23 @@
       "name_ko": "시즈키 토아",
       "name_en": "Shizuki Toa",
       "unit": "ABYSS",
-      "followers": 148837,
-      "follower_delta": 108720,
-      "follower_per_day": 2365.2,
+      "followers": 148840,
+      "follower_delta": 108723,
+      "follower_per_day": 2364.9,
       "n_sessions": 44,
       "n_live_points": 1320,
       "peak_ccu": 62637,
       "avg_ccu": 6600,
-      "ccu_per_1k_followers": 420.84
+      "ccu_per_1k_followers": 420.83
     },
     {
       "rank": 4,
       "name_ko": "하나요 히요리",
       "name_en": "Hanayo Hiyori",
       "unit": "ABYSS",
-      "followers": 170501,
-      "follower_delta": 131343,
-      "follower_per_day": 2857.4,
+      "followers": 170502,
+      "follower_delta": 131344,
+      "follower_per_day": 2856.9,
       "n_sessions": 47,
       "n_live_points": 1211,
       "peak_ccu": 60712,
@@ -101,8 +101,8 @@
       "name_ko": "아라하시 타비",
       "name_en": "Arahashi Tabi",
       "unit": "UNIVERSE",
-      "followers": 283900,
-      "follower_delta": 28574,
+      "followers": 283901,
+      "follower_delta": 28575,
       "follower_per_day": 262.5,
       "n_sessions": 180,
       "n_live_points": 3431,
@@ -115,22 +115,22 @@
       "name_ko": "유즈하 리코",
       "name_en": "Yuzuha Riko",
       "unit": "CLICHE",
-      "followers": 238820,
-      "follower_delta": 29485,
+      "followers": 238821,
+      "follower_delta": 29486,
       "follower_per_day": 270.9,
       "n_sessions": 176,
       "n_live_points": 3278,
       "peak_ccu": 33491,
       "avg_ccu": 3315,
-      "ccu_per_1k_followers": 140.24
+      "ccu_per_1k_followers": 140.23
     },
     {
       "rank": 8,
       "name_ko": "네네코 마시로",
       "name_en": "Neneko Mashiro",
       "unit": "UNIVERSE",
-      "followers": 233529,
-      "follower_delta": 23710,
+      "followers": 233528,
+      "follower_delta": 23709,
       "follower_per_day": 217.8,
       "n_sessions": 153,
       "n_live_points": 2076,
@@ -145,7 +145,7 @@
       "unit": "CLICHE",
       "followers": 240336,
       "follower_delta": 32910,
-      "follower_per_day": 302.4,
+      "follower_per_day": 302.3,
       "n_sessions": 151,
       "n_live_points": 2650,
       "peak_ccu": 24385,
@@ -171,8 +171,8 @@
       "name_ko": "아카네 리제",
       "name_en": "Akane Lize",
       "unit": "UNIVERSE",
-      "followers": 281411,
-      "follower_delta": 28509,
+      "followers": 281412,
+      "follower_delta": 28510,
       "follower_per_day": 261.9,
       "n_sessions": 130,
       "n_live_points": 2046,
@@ -213,13 +213,13 @@
       "name_ko": "아야츠노 유니",
       "name_en": "Ayatsuno Yuni",
       "unit": "EVERYS",
-      "followers": 325756,
-      "follower_delta": 23836,
-      "follower_per_day": 219.0,
+      "followers": 325764,
+      "follower_delta": 23844,
+      "follower_per_day": 219.1,
       "n_sessions": 162,
-      "n_live_points": 3014,
+      "n_live_points": 3015,
       "peak_ccu": 12362,
-      "avg_ccu": 3543,
+      "avg_ccu": 3545,
       "ccu_per_1k_followers": 37.95
     }
   ],
@@ -2253,6 +2253,18 @@
       "category": "마인크래프트"
     },
     {
+      "name_ko": "아야츠노 유니",
+      "name_en": "Ayatsuno Yuni",
+      "unit": "EVERYS",
+      "start_kst": "2026-11-29 06:58",
+      "observed_min": 258.1,
+      "n_points": 26,
+      "peak_ccu": 9005,
+      "avg_ccu": 6418,
+      "title": "유니 모 ? 닝 ? ",
+      "category": "talk"
+    },
+    {
       "name_ko": "하나코 나나",
       "name_en": "Hanako Nana",
       "unit": "CLICHE",
@@ -2304,18 +2316,6 @@
       "name_ko": "시라유키 히나",
       "name_en": "Shirayuki Hina",
       "unit": "UNIVERSE",
-      "start_kst": "2026-08-24 01:35",
-      "observed_min": 24.1,
-      "n_points": 2,
-      "peak_ccu": 8757,
-      "avg_ccu": 8536,
-      "title": "초심 찾기 2일챠ㅑ 청룡이었지만 스토리는 모르는 청년의 봉누도 클립 월드컵",
-      "category": "talk"
-    },
-    {
-      "name_ko": "시라유키 히나",
-      "name_en": "Shirayuki Hina",
-      "unit": "UNIVERSE",
       "start_kst": "2026-10-11 13:41",
       "observed_min": 699.9,
       "n_points": 72,
@@ -2325,15 +2325,15 @@
       "category": "talk"
     },
     {
-      "name_ko": "텐코 시부키",
-      "name_en": "Tenko Shibuki",
-      "unit": "CLICHE",
-      "start_kst": "2026-09-14 17:41",
-      "observed_min": 560.9,
-      "n_points": 57,
-      "peak_ccu": 8746,
-      "avg_ccu": 6353,
-      "title": "오늘부터 봉누도2 경찰 정지해",
+      "name_ko": "시라유키 히나",
+      "name_en": "Shirayuki Hina",
+      "unit": "UNIVERSE",
+      "start_kst": "2026-08-24 01:35",
+      "observed_min": 24.1,
+      "n_points": 2,
+      "peak_ccu": 8757,
+      "avg_ccu": 8536,
+      "title": "초심 찾기 2일챠ㅑ 청룡이었지만 스토리는 모르는 청년의 봉누도 클립 월드컵",
       "category": "talk"
     },
     {
@@ -2346,6 +2346,18 @@
       "peak_ccu": 8746,
       "avg_ccu": 4867,
       "title": "7시 대기방🙏🙏🙏",
+      "category": "talk"
+    },
+    {
+      "name_ko": "텐코 시부키",
+      "name_en": "Tenko Shibuki",
+      "unit": "CLICHE",
+      "start_kst": "2026-09-14 17:41",
+      "observed_min": 560.9,
+      "n_points": 57,
+      "peak_ccu": 8746,
+      "avg_ccu": 6353,
+      "title": "오늘부터 봉누도2 경찰 정지해",
       "category": "talk"
     },
     {
@@ -2382,18 +2394,6 @@
       "peak_ccu": 8726,
       "avg_ccu": 3816,
       "title": "아 방제 안바꿨다",
-      "category": "talk"
-    },
-    {
-      "name_ko": "아야츠노 유니",
-      "name_en": "Ayatsuno Yuni",
-      "unit": "EVERYS",
-      "start_kst": "2026-11-29 06:58",
-      "observed_min": 247.8,
-      "n_points": 25,
-      "peak_ccu": 8700,
-      "avg_ccu": 6314,
-      "title": "유니 모 ? 닝 ? ",
       "category": "talk"
     },
     {
@@ -64251,6 +64251,10 @@
         [
           "2026-11-29 11:06",
           8700
+        ],
+        [
+          "2026-11-29 11:16",
+          9005
         ]
       ]
     },

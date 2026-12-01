@@ -1,28 +1,28 @@
 {
   "meta": {
-    "fetched_at": "2026-12-01T17:05:36.088227+00:00",
-    "n_snapshots": 158786,
+    "fetched_at": "2026-12-01T17:15:56.982857+00:00",
+    "n_snapshots": 158801,
     "n_members": 15,
     "span": [
       "2026-08-12T05:55:39.176Z",
-      "2026-12-01T17:05:36.088227+00:00"
+      "2026-12-01T17:15:56.982857+00:00"
     ],
     "interval_min": 10,
     "source": "Chzzk 비공식 API (channels + polling live-status)",
     "note": "동시시청자는 소급 수집 불가. 이 파일은 계속 자라는 시계열이다."
   },
   "coverage": {
-    "n_snapshots": 145795,
-    "n_timepoints": 12273,
-    "span_hours": 2675.17,
-    "observed_hours": 2107.56,
+    "n_snapshots": 145809,
+    "n_timepoints": 12274,
+    "span_hours": 2675.34,
+    "observed_hours": 2107.74,
     "coverage_ratio": 0.788,
     "largest_gap_hours": 11.3,
-    "n_live_rows": 32582,
+    "n_live_rows": 32584,
     "members": 14,
     "members_tracked": 14,
     "first": "2026-08-12T05:55:39.176000+00:00",
-    "last": "2026-12-01T17:05:36.088227+00:00"
+    "last": "2026-12-01T17:15:56.982857+00:00"
   },
   "enough_coverage": true,
   "members": [
@@ -31,42 +31,42 @@
       "name_ko": "토키노 메리",
       "name_en": "Tokino Mary",
       "unit": "ABYSS",
-      "followers": 189064,
-      "follower_delta": 147856,
-      "follower_per_day": 3042.9,
+      "followers": 189072,
+      "follower_delta": 147864,
+      "follower_per_day": 3042.6,
       "n_sessions": 45,
-      "n_live_points": 1134,
+      "n_live_points": 1135,
       "peak_ccu": 79149,
-      "avg_ccu": 12109,
-      "ccu_per_1k_followers": 418.64
+      "avg_ccu": 12104,
+      "ccu_per_1k_followers": 418.62
     },
     {
       "rank": 2,
       "name_ko": "코가네 랑",
       "name_en": "Cogane Rang",
       "unit": "ABYSS",
-      "followers": 149746,
-      "follower_delta": 109578,
-      "follower_per_day": 2255.1,
+      "followers": 149749,
+      "follower_delta": 109581,
+      "follower_per_day": 2254.8,
       "n_sessions": 47,
       "n_live_points": 1411,
       "peak_ccu": 67950,
       "avg_ccu": 5866,
-      "ccu_per_1k_followers": 453.77
+      "ccu_per_1k_followers": 453.76
     },
     {
       "rank": 3,
       "name_ko": "시즈키 토아",
       "name_en": "Shizuki Toa",
       "unit": "ABYSS",
-      "followers": 149502,
-      "follower_delta": 109385,
-      "follower_per_day": 2251.1,
+      "followers": 149506,
+      "follower_delta": 109389,
+      "follower_per_day": 2250.9,
       "n_sessions": 47,
       "n_live_points": 1383,
       "peak_ccu": 62637,
       "avg_ccu": 6489,
-      "ccu_per_1k_followers": 418.97
+      "ccu_per_1k_followers": 418.96
     },
     {
       "rank": 4,
@@ -75,7 +75,7 @@
       "unit": "ABYSS",
       "followers": 171955,
       "follower_delta": 132797,
-      "follower_per_day": 2733.0,
+      "follower_per_day": 2732.5,
       "n_sessions": 50,
       "n_live_points": 1279,
       "peak_ccu": 60712,
@@ -101,8 +101,8 @@
       "name_ko": "아라하시 타비",
       "name_en": "Arahashi Tabi",
       "unit": "UNIVERSE",
-      "followers": 284118,
-      "follower_delta": 28792,
+      "followers": 284119,
+      "follower_delta": 28793,
       "follower_per_day": 258.3,
       "n_sessions": 181,
       "n_live_points": 3460,
@@ -115,8 +115,8 @@
       "name_ko": "유즈하 리코",
       "name_en": "Yuzuha Riko",
       "unit": "CLICHE",
-      "followers": 239410,
-      "follower_delta": 30075,
+      "followers": 239412,
+      "follower_delta": 30077,
       "follower_per_day": 269.8,
       "n_sessions": 179,
       "n_live_points": 3344,
@@ -129,22 +129,22 @@
       "name_ko": "네네코 마시로",
       "name_en": "Neneko Mashiro",
       "unit": "UNIVERSE",
-      "followers": 233876,
-      "follower_delta": 24057,
+      "followers": 233878,
+      "follower_delta": 24059,
       "follower_per_day": 215.8,
       "n_sessions": 155,
       "n_live_points": 2081,
       "peak_ccu": 28071,
       "avg_ccu": 3146,
-      "ccu_per_1k_followers": 120.03
+      "ccu_per_1k_followers": 120.02
     },
     {
       "rank": 9,
       "name_ko": "하나코 나나",
       "name_en": "Hanako Nana",
       "unit": "CLICHE",
-      "followers": 240824,
-      "follower_delta": 33398,
+      "followers": 240825,
+      "follower_delta": 33399,
       "follower_per_day": 299.6,
       "n_sessions": 154,
       "n_live_points": 2686,
@@ -157,27 +157,27 @@
       "name_ko": "아오쿠모 린",
       "name_en": "Aokumo Rin",
       "unit": "CLICHE",
-      "followers": 247875,
-      "follower_delta": 28775,
+      "followers": 247878,
+      "follower_delta": 28778,
       "follower_per_day": 258.2,
       "n_sessions": 152,
       "n_live_points": 2357,
       "peak_ccu": 23247,
       "avg_ccu": 3371,
-      "ccu_per_1k_followers": 93.79
+      "ccu_per_1k_followers": 93.78
     },
     {
       "rank": 11,
       "name_ko": "아카네 리제",
       "name_en": "Akane Lize",
       "unit": "UNIVERSE",
-      "followers": 281836,
-      "follower_delta": 28934,
+      "followers": 281845,
+      "follower_delta": 28943,
       "follower_per_day": 259.6,
       "n_sessions": 131,
-      "n_live_points": 2068,
+      "n_live_points": 2069,
       "peak_ccu": 18587,
-      "avg_ccu": 3510,
+      "avg_ccu": 3511,
       "ccu_per_1k_followers": 65.95
     },
     {
@@ -199,8 +199,8 @@
       "name_ko": "시라유키 히나",
       "name_en": "Shirayuki Hina",
       "unit": "UNIVERSE",
-      "followers": 256406,
-      "follower_delta": 19558,
+      "followers": 256411,
+      "follower_delta": 19563,
       "follower_per_day": 175.5,
       "n_sessions": 191,
       "n_live_points": 3085,
@@ -213,8 +213,8 @@
       "name_ko": "아야츠노 유니",
       "name_en": "Ayatsuno Yuni",
       "unit": "EVERYS",
-      "followers": 326108,
-      "follower_delta": 24188,
+      "followers": 326109,
+      "follower_delta": 24189,
       "follower_per_day": 217.0,
       "n_sessions": 163,
       "n_live_points": 3077,
@@ -1861,10 +1861,10 @@
       "name_en": "Tokino Mary",
       "unit": "ABYSS",
       "start_kst": "2026-12-01 22:28",
-      "observed_min": 217.3,
-      "n_points": 22,
+      "observed_min": 227.7,
+      "n_points": 23,
       "peak_ccu": 10109,
-      "avg_ccu": 8391,
+      "avg_ccu": 8307,
       "title": "스텔 마끼끼!!!",
       "category": "마인크래프트"
     },
@@ -2809,10 +2809,10 @@
       "name_en": "Akane Lize",
       "unit": "UNIVERSE",
       "start_kst": "2026-12-01 22:28",
-      "observed_min": 217.3,
-      "n_points": 22,
+      "observed_min": 227.7,
+      "n_points": 23,
       "peak_ccu": 7980,
-      "avg_ccu": 6248,
+      "avg_ccu": 6228,
       "title": "감쟈띠 3d데뷔 같이보기😏",
       "category": "마인크래프트"
     },
@@ -29752,6 +29752,10 @@
         [
           "2026-12-02 02:05",
           5970
+        ],
+        [
+          "2026-12-02 02:15",
+          5785
         ]
       ]
     },
@@ -138492,6 +138496,10 @@
         [
           "2026-12-02 02:05",
           6746
+        ],
+        [
+          "2026-12-02 02:15",
+          6448
         ]
       ]
     },

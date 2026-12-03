@@ -1,28 +1,28 @@
 {
   "meta": {
-    "fetched_at": "2026-12-03T18:47:17.253884+00:00",
-    "n_snapshots": 159746,
+    "fetched_at": "2026-12-03T18:57:40.338377+00:00",
+    "n_snapshots": 159761,
     "n_members": 15,
     "span": [
       "2026-08-12T05:55:39.176Z",
-      "2026-12-03T18:47:17.253884+00:00"
+      "2026-12-03T18:57:40.338377+00:00"
     ],
     "interval_min": 10,
     "source": "Chzzk 비공식 API (channels + polling live-status)",
     "note": "동시시청자는 소급 수집 불가. 이 파일은 계속 자라는 시계열이다."
   },
   "coverage": {
-    "n_snapshots": 146691,
-    "n_timepoints": 12337,
-    "span_hours": 2724.86,
-    "observed_hours": 2118.73,
+    "n_snapshots": 146705,
+    "n_timepoints": 12338,
+    "span_hours": 2725.03,
+    "observed_hours": 2118.9,
     "coverage_ratio": 0.778,
     "largest_gap_hours": 21.81,
-    "n_live_rows": 32850,
+    "n_live_rows": 32851,
     "members": 14,
     "members_tracked": 14,
     "first": "2026-08-12T05:55:39.176000+00:00",
-    "last": "2026-12-03T18:47:17.253884+00:00"
+    "last": "2026-12-03T18:57:40.338377+00:00"
   },
   "enough_coverage": true,
   "members": [
@@ -33,7 +33,7 @@
       "unit": "ABYSS",
       "followers": 189411,
       "follower_delta": 148203,
-      "follower_per_day": 2925.3,
+      "follower_per_day": 2924.9,
       "n_sessions": 46,
       "n_live_points": 1146,
       "peak_ccu": 79149,
@@ -45,9 +45,9 @@
       "name_ko": "코가네 랑",
       "name_en": "Cogane Rang",
       "unit": "ABYSS",
-      "followers": 150056,
-      "follower_delta": 109888,
-      "follower_per_day": 2169.1,
+      "followers": 150055,
+      "follower_delta": 109887,
+      "follower_per_day": 2168.7,
       "n_sessions": 48,
       "n_live_points": 1442,
       "peak_ccu": 67950,
@@ -59,28 +59,28 @@
       "name_ko": "시즈키 토아",
       "name_en": "Shizuki Toa",
       "unit": "ABYSS",
-      "followers": 149956,
-      "follower_delta": 109839,
-      "follower_per_day": 2168.1,
+      "followers": 149955,
+      "follower_delta": 109838,
+      "follower_per_day": 2167.8,
       "n_sessions": 48,
       "n_live_points": 1402,
       "peak_ccu": 62637,
       "avg_ccu": 6450,
-      "ccu_per_1k_followers": 417.7
+      "ccu_per_1k_followers": 417.71
     },
     {
       "rank": 4,
       "name_ko": "하나요 히요리",
       "name_en": "Hanayo Hiyori",
       "unit": "ABYSS",
-      "followers": 172701,
-      "follower_delta": 133543,
-      "follower_per_day": 2636.0,
+      "followers": 172710,
+      "follower_delta": 133552,
+      "follower_per_day": 2635.8,
       "n_sessions": 51,
-      "n_live_points": 1299,
+      "n_live_points": 1300,
       "peak_ccu": 60712,
-      "avg_ccu": 14809,
-      "ccu_per_1k_followers": 351.54
+      "avg_ccu": 14807,
+      "ccu_per_1k_followers": 351.53
     },
     {
       "rank": 5,
@@ -171,8 +171,8 @@
       "name_ko": "아카네 리제",
       "name_en": "Akane Lize",
       "unit": "UNIVERSE",
-      "followers": 282123,
-      "follower_delta": 29221,
+      "followers": 282124,
+      "follower_delta": 29222,
       "follower_per_day": 257.4,
       "n_sessions": 132,
       "n_live_points": 2096,
@@ -185,8 +185,8 @@
       "name_ko": "텐코 시부키",
       "name_en": "Tenko Shibuki",
       "unit": "CLICHE",
-      "followers": 267340,
-      "follower_delta": 26223,
+      "followers": 267341,
+      "follower_delta": 26224,
       "follower_per_day": 231.0,
       "n_sessions": 163,
       "n_live_points": 3159,
@@ -817,10 +817,10 @@
       "name_en": "Hanayo Hiyori",
       "unit": "ABYSS",
       "start_kst": "2026-12-04 00:29",
-      "observed_min": 197.5,
-      "n_points": 20,
+      "observed_min": 207.9,
+      "n_points": 21,
       "peak_ccu": 15953,
-      "avg_ccu": 13889,
+      "avg_ccu": 13772,
       "title": "🔴하나요 히...님의 라이브 시작",
       "category": "공응연식 공포 진단"
     },
@@ -87506,6 +87506,10 @@
         [
           "2026-12-04 03:47",
           11562
+        ],
+        [
+          "2026-12-04 03:57",
+          11441
         ]
       ]
     },

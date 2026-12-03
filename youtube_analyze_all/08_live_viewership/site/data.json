@@ -1,28 +1,28 @@
 {
   "meta": {
-    "fetched_at": "2026-12-03T15:40:17.604086+00:00",
-    "n_snapshots": 159476,
+    "fetched_at": "2026-12-03T15:50:40.677182+00:00",
+    "n_snapshots": 159491,
     "n_members": 15,
     "span": [
       "2026-08-12T05:55:39.176Z",
-      "2026-12-03T15:40:17.604086+00:00"
+      "2026-12-03T15:50:40.677182+00:00"
     ],
     "interval_min": 10,
     "source": "Chzzk 비공식 API (channels + polling live-status)",
     "note": "동시시청자는 소급 수집 불가. 이 파일은 계속 자라는 시계열이다."
   },
   "coverage": {
-    "n_snapshots": 146439,
-    "n_timepoints": 12319,
-    "span_hours": 2721.74,
-    "observed_hours": 2115.58,
+    "n_snapshots": 146453,
+    "n_timepoints": 12320,
+    "span_hours": 2721.92,
+    "observed_hours": 2115.76,
     "coverage_ratio": 0.777,
     "largest_gap_hours": 21.81,
-    "n_live_rows": 32829,
+    "n_live_rows": 32831,
     "members": 14,
     "members_tracked": 14,
     "first": "2026-08-12T05:55:39.176000+00:00",
-    "last": "2026-12-03T15:40:17.604086+00:00"
+    "last": "2026-12-03T15:50:40.677182+00:00"
   },
   "enough_coverage": true,
   "members": [
@@ -31,9 +31,9 @@
       "name_ko": "토키노 메리",
       "name_en": "Tokino Mary",
       "unit": "ABYSS",
-      "followers": 189387,
-      "follower_delta": 148179,
-      "follower_per_day": 2932.4,
+      "followers": 189390,
+      "follower_delta": 148182,
+      "follower_per_day": 2932.0,
       "n_sessions": 46,
       "n_live_points": 1146,
       "peak_ccu": 79149,
@@ -45,56 +45,56 @@
       "name_ko": "코가네 랑",
       "name_en": "Cogane Rang",
       "unit": "ABYSS",
-      "followers": 150039,
-      "follower_delta": 109871,
-      "follower_per_day": 2174.3,
+      "followers": 150042,
+      "follower_delta": 109874,
+      "follower_per_day": 2174.0,
       "n_sessions": 48,
       "n_live_points": 1442,
       "peak_ccu": 67950,
       "avg_ccu": 5815,
-      "ccu_per_1k_followers": 452.88
+      "ccu_per_1k_followers": 452.87
     },
     {
       "rank": 3,
       "name_ko": "시즈키 토아",
       "name_en": "Shizuki Toa",
       "unit": "ABYSS",
-      "followers": 149937,
-      "follower_delta": 109820,
-      "follower_per_day": 2173.3,
+      "followers": 149940,
+      "follower_delta": 109823,
+      "follower_per_day": 2173.0,
       "n_sessions": 48,
       "n_live_points": 1402,
       "peak_ccu": 62637,
       "avg_ccu": 6450,
-      "ccu_per_1k_followers": 417.76
+      "ccu_per_1k_followers": 417.75
     },
     {
       "rank": 4,
       "name_ko": "하나요 히요리",
       "name_en": "Hanayo Hiyori",
       "unit": "ABYSS",
-      "followers": 172560,
-      "follower_delta": 133402,
-      "follower_per_day": 2640.0,
+      "followers": 172569,
+      "follower_delta": 133411,
+      "follower_per_day": 2639.8,
       "n_sessions": 51,
-      "n_live_points": 1281,
+      "n_live_points": 1282,
       "peak_ccu": 60712,
       "avg_ccu": 14825,
-      "ccu_per_1k_followers": 351.83
+      "ccu_per_1k_followers": 351.81
     },
     {
       "rank": 5,
       "name_ko": "사키하네 후야",
       "name_en": "Sakihane Huya",
       "unit": "EVERYS",
-      "followers": 185871,
-      "follower_delta": 29130,
+      "followers": 185879,
+      "follower_delta": 29138,
       "follower_per_day": 256.9,
       "n_sessions": 116,
-      "n_live_points": 2105,
+      "n_live_points": 2106,
       "peak_ccu": 38402,
-      "avg_ccu": 2422,
-      "ccu_per_1k_followers": 206.61
+      "avg_ccu": 2423,
+      "ccu_per_1k_followers": 206.6
     },
     {
       "rank": 6,
@@ -129,8 +129,8 @@
       "name_ko": "네네코 마시로",
       "name_en": "Neneko Mashiro",
       "unit": "UNIVERSE",
-      "followers": 234144,
-      "follower_delta": 24325,
+      "followers": 234143,
+      "follower_delta": 24324,
       "follower_per_day": 214.5,
       "n_sessions": 156,
       "n_live_points": 2102,
@@ -143,8 +143,8 @@
       "name_ko": "하나코 나나",
       "name_en": "Hanako Nana",
       "unit": "CLICHE",
-      "followers": 241127,
-      "follower_delta": 33701,
+      "followers": 241128,
+      "follower_delta": 33702,
       "follower_per_day": 297.2,
       "n_sessions": 155,
       "n_live_points": 2689,
@@ -157,8 +157,8 @@
       "name_ko": "아오쿠모 린",
       "name_en": "Aokumo Rin",
       "unit": "CLICHE",
-      "followers": 248081,
-      "follower_delta": 28981,
+      "followers": 248083,
+      "follower_delta": 28983,
       "follower_per_day": 255.6,
       "n_sessions": 152,
       "n_live_points": 2357,
@@ -171,8 +171,8 @@
       "name_ko": "아카네 리제",
       "name_en": "Akane Lize",
       "unit": "UNIVERSE",
-      "followers": 282113,
-      "follower_delta": 29211,
+      "followers": 282115,
+      "follower_delta": 29213,
       "follower_per_day": 257.6,
       "n_sessions": 132,
       "n_live_points": 2096,
@@ -185,8 +185,8 @@
       "name_ko": "텐코 시부키",
       "name_en": "Tenko Shibuki",
       "unit": "CLICHE",
-      "followers": 267335,
-      "follower_delta": 26218,
+      "followers": 267334,
+      "follower_delta": 26217,
       "follower_per_day": 231.2,
       "n_sessions": 163,
       "n_live_points": 3159,
@@ -213,8 +213,8 @@
       "name_ko": "아야츠노 유니",
       "name_en": "Ayatsuno Yuni",
       "unit": "EVERYS",
-      "followers": 326348,
-      "follower_delta": 24428,
+      "followers": 326347,
+      "follower_delta": 24427,
       "follower_per_day": 215.4,
       "n_sessions": 164,
       "n_live_points": 3092,
@@ -817,10 +817,10 @@
       "name_en": "Hanayo Hiyori",
       "unit": "ABYSS",
       "start_kst": "2026-12-04 00:29",
-      "observed_min": 10.6,
-      "n_points": 2,
+      "observed_min": 20.9,
+      "n_points": 3,
       "peak_ccu": 15953,
-      "avg_ccu": 15595,
+      "avg_ccu": 15413,
       "title": "🔴하나요 히...님의 라이브 시작",
       "category": "공응연식 공포 진단"
     },
@@ -11125,10 +11125,10 @@
       "name_en": "Sakihane Huya",
       "unit": "EVERYS",
       "start_kst": "2026-12-04 00:29",
-      "observed_min": 10.6,
-      "n_points": 2,
+      "observed_min": 20.9,
+      "n_points": 3,
       "peak_ccu": 4122,
-      "avg_ccu": 4059,
+      "avg_ccu": 4045,
       "title": "테라리아 2일차",
       "category": "테라리아"
     },
@@ -87434,6 +87434,10 @@
         [
           "2026-12-04 00:40",
           15238
+        ],
+        [
+          "2026-12-04 00:50",
+          15048
         ]
       ]
     },
@@ -104272,6 +104276,10 @@
         [
           "2026-12-04 00:40",
           4122
+        ],
+        [
+          "2026-12-04 00:50",
+          4016
         ]
       ]
     },

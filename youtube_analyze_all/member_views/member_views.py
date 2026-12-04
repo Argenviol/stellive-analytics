@@ -52,7 +52,8 @@ CHANNELS = {"yuni": "UClbYIn9LDbbFZ9w2shX3K0g", "huya": "UC0YQnenKBCu5sGb7H61n6H
 SONG_KEY = {"lize": "rize"}
 SONG_KINDS = ("orig", "game", "multi", "ext", "cover")
 MEMBERS = [("yuni", "유니"), ("huya", "후야"), ("hina", "히나"), ("mashiro", "마시로"), ("lize", "리제"),
-           ("tabi", "타비"), ("shibuki", "시부키"), ("rin", "린"), ("nana", "나나"), ("riko", "리코")]
+           ("tabi", "타비"), ("shibuki", "시부키"), ("rin", "린"), ("nana", "나나"), ("riko", "리코"),
+           ("toa", "토아"), ("ran", "랑"), ("hiyori", "히요리"), ("mary", "메리")]
 
 
 def _post(ep, body):
@@ -189,7 +190,7 @@ def summary():
     for key, name in MEMBERS:
         v, s = load(key)
         reg, sh = [x for x in v if x["shorts"] != 1], [x for x in v if x["shorts"] == 1]
-        top = lambda rows: max(rows, key=lambda x: x["views"])
+        top = lambda rows: max(rows, key=lambda x: x["views"]) if rows else {"views": 0, "title": "—"}
         rec = [x for x in v if _day(x["date"]) >= RECENT_FROM]
         print(" | ".join([name, man(_avg(v)), man(_avg(reg)), man(_avg(sh)), man(_avg(rec)),
                           f"{man(top(sh)['views'])} {top(sh)['title'][:30]}", f"{man(top(reg)['views'])} {top(reg)['title'][:30]}",
@@ -209,6 +210,10 @@ FEATURES = {
     "타비": "웃긴 밈·상황극, 영상 수가 가장 많음.<br>한국 곡 커버가 강함",
     "후야": "데뷔가 늦어 같은 기간으로 맞추면 유니와 비슷.<br>쇼츠 비중이 높음",
     "마시로": "전체적으로 낮음.<br>쇼츠를 거의 안 올림",
+    "토아": "4기 ABYSS (2026-10-17 데뷔, 초기 표본)",
+    "랑": "4기 ABYSS (2026-10-17 데뷔, 초기 표본)",
+    "히요리": "4기 ABYSS (2026-10-18 데뷔, 초기 표본)",
+    "메리": "4기 ABYSS (2026-10-18 데뷔, 초기 표본)",
 }
 
 
@@ -237,7 +242,7 @@ def report():
     song = sorted(rows, key=lambda r: -_avg(r["s"]))
     out = ["# 멤버별 유튜브·노래 조회수 정리", "",
            f"기준: 각 멤버 유튜브 채널에 **{cut}까지 올라온 영상**, 조회수는 **{collected}** 기준(매주 월요일 자동 갱신).",
-           "숫자는 만 단위로 반올림했습니다. 4기 ABYSS·창립자·졸업 멤버는 표에서 뺐습니다.", "",
+           "숫자는 만 단위로 반올림했습니다. 창립자·졸업 멤버는 표에서 뺐습니다(소속 탤런트 14명 기준).", "",
            "## 바로 보기", "", "| 무엇을 | 어디서 |", "|---|---|",
            "| 영상 조회수 순위 (노래 제외) | [1. 영상](#1-영상-노래-제외) |", "| 노래 조회수 순위 | [2. 노래](#2-노래) |",
            "| 멤버별 특징 | [3. 멤버별 특징](#3-멤버별-특징) |", "| 어떻게 셌나 | [4. 기준](#4-기준) |", "",

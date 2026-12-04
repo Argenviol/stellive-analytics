@@ -36,7 +36,7 @@
 | 08 | 동시시청자는 어떻게 움직이는가 | 치지직 라이브 (10분 간격) | 10분 |
 | 12 | 무슨 **사건**이 지표를 움직였는가 | 01·02·03·08 재사용 | 매일 |
 
-## 분석 결과 (2026-11-28 기준)
+## 분석 결과 (2026-12-04 갱신)
 
 수집은 [`collect/`](youtube_analyze_all/collect/), 분석은 [`analysis/`](youtube_analyze_all/analysis/)로 나뉘어 있고, 둘 다 GitHub Actions 가 자동으로 돌립니다.
 아래 숫자는 이 날짜의 스냅샷이며 최신 값은 [`analysis/out/`](youtube_analyze_all/analysis/out/)에 있습니다. 가설 정의는 [`자료_점검_및_분석계획.md`](자료_점검_및_분석계획.md).
@@ -57,7 +57,7 @@
 
 ### Q2. 같은 숏폼 형식을 누가 먼저 올렸고 누구 반응이 좋았나 — [`shorts_first_movers.md`](youtube_analyze_all/analysis/out/shorts_first_movers.md) · [`shorts_formats.md`](youtube_analyze_all/analysis/out/shorts_formats.md)
 
-쇼츠 2,192개(멤버 10명)를 같은 해시태그 단위로 묶고, 조회수를 그 멤버 쇼츠 조회수 중앙값으로 나눈 **상대 조회수**로 견줬습니다.
+쇼츠 2,192개 이상(창립자 제외 소속 멤버 14명 기준)을 같은 해시태그 단위로 묶고, 조회수를 그 멤버 쇼츠 조회수 중앙값으로 나눈 **상대 조회수**로 견줬습니다.
 
 | 확인한 것 | 결과 |
 |---|---|

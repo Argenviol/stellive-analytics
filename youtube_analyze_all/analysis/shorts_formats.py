@@ -24,7 +24,7 @@ import pandas as pd
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 OUT = HERE / "out"
-KEYS = ["yuni", "huya", "hina", "mashiro", "lize", "tabi", "shibuki", "rin", "nana", "riko"]
+KEYS = ["yuni", "huya", "hina", "mashiro", "lize", "tabi", "shibuki", "rin", "nana", "riko", "toa", "ran", "hiyori", "mary"]
 GENERIC = {"stella", "mode", "on", "stellive", "스텔라이브", "shorts", "vtuber", "버튜버", "쇼츠", "short", "stellar", "virtual", "youtubeshorts"}
 MEMBER_TAGS = {"유니", "후야", "히나", "마시로", "리제", "타비", "시부키", "린", "나나", "리코", "토아", "랑", "히요리", "메리", "강지",
                "아야츠노유니", "사키하네후야", "시라유키히나", "네네코마시로", "아카네리제", "아라하시타비", "텐코시부키", "아오쿠모린", "하나코나나", "유즈하리코"}
@@ -86,8 +86,10 @@ def main() -> int:
     d["tags"] = d["title"].map(tags)
     base_hit = (d["rel"] >= HIT).mean()
     cut = d["date"].max() - pd.Timedelta(days=90)
+    meta_f = ROOT / "member_views" / "data" / "meta.json"
+    collected = json.loads(meta_f.read_text(encoding="utf-8")).get("collected", "2026-10-27") if meta_f.exists() else "2026-10-27"
     L = ["# 스텔라이브 쇼츠 형식 현황", "",
-         f"쇼츠 {len(d):,}개 · 멤버 10명 · 업로드 {d['date'].min().date()} ~ {d['date'].max().date()} · 조회수 수집 시점 2026-10-27", "",
+         f"쇼츠 {len(d):,}개 · 멤버 {d['member'].nunique()}명(창립자 제외 14명 기준) · 업로드 {d['date'].min().date()} ~ {d['date'].max().date()} · 조회수 수집 시점 {collected}", "",
          f"상대 조회수 = 쇼츠 조회수 ÷ 그 멤버 쇼츠 중앙값. 전체에서 상대 조회수 ≥{HIT:g} 인 '터진' 쇼츠 비율은 {base_hit:.1%}.", ""]
 
     r = lift(d)
@@ -140,7 +142,7 @@ def main() -> int:
     else:
         L += ["아직 쌓이지 않았다 — 처음 한 번 돌고 나면 다음 실행부터 보인다.", ""]
     L += ["## 한계", "", "- 조회수는 한 시점 누적이라 오래된 쇼츠가 유리하다. 같은 업로드 후 일수로 맞춘 비교가 아니다.",
-          "- 캐릭터 디자인 유행은 이미지 분석이 필요해 다루지 않는다. 스텔라이브 10명 밖의 숏폼 유행도 이 자료에 없다."]
+          "- 창립자 제외 소속 멤버 14명의 쇼츠만이다. 스텔라이브 밖의 숏폼 유행은 이 자료에 없다."]
     (OUT / "shorts_formats.md").write_text("\n".join(L) + "\n", encoding="utf-8")
     print("\n".join(L))
     return 0

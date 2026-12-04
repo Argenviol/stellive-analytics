@@ -1,28 +1,28 @@
 {
   "meta": {
-    "fetched_at": "2026-12-04T17:57:32.562497+00:00",
-    "n_snapshots": 160481,
+    "fetched_at": "2026-12-04T18:07:53.626550+00:00",
+    "n_snapshots": 160496,
     "n_members": 15,
     "span": [
       "2026-08-12T05:55:39.176Z",
-      "2026-12-04T17:57:32.562497+00:00"
+      "2026-12-04T18:07:53.626550+00:00"
     ],
     "interval_min": 10,
     "source": "Chzzk 비공식 API (channels + polling live-status)",
     "note": "동시시청자는 소급 수집 불가. 이 파일은 계속 자라는 시계열이다."
   },
   "coverage": {
-    "n_snapshots": 147377,
-    "n_timepoints": 12386,
-    "span_hours": 2748.03,
-    "observed_hours": 2127.31,
+    "n_snapshots": 147391,
+    "n_timepoints": 12387,
+    "span_hours": 2748.2,
+    "observed_hours": 2127.49,
     "coverage_ratio": 0.774,
     "largest_gap_hours": 21.81,
-    "n_live_rows": 33148,
+    "n_live_rows": 33149,
     "members": 14,
     "members_tracked": 14,
     "first": "2026-08-12T05:55:39.176000+00:00",
-    "last": "2026-12-04T17:57:32.562497+00:00"
+    "last": "2026-12-04T18:07:53.626550+00:00"
   },
   "enough_coverage": true,
   "members": [
@@ -31,56 +31,56 @@
       "name_ko": "토키노 메리",
       "name_en": "Tokino Mary",
       "unit": "ABYSS",
-      "followers": 189589,
-      "follower_delta": 148381,
-      "follower_per_day": 2874.1,
+      "followers": 189592,
+      "follower_delta": 148384,
+      "follower_per_day": 2873.7,
       "n_sessions": 47,
       "n_live_points": 1163,
       "peak_ccu": 79149,
       "avg_ccu": 11953,
-      "ccu_per_1k_followers": 417.48
+      "ccu_per_1k_followers": 417.47
     },
     {
       "rank": 2,
       "name_ko": "코가네 랑",
       "name_en": "Cogane Rang",
       "unit": "ABYSS",
-      "followers": 150210,
-      "follower_delta": 110042,
-      "follower_per_day": 2131.5,
+      "followers": 150212,
+      "follower_delta": 110044,
+      "follower_per_day": 2131.2,
       "n_sessions": 49,
       "n_live_points": 1474,
       "peak_ccu": 67950,
       "avg_ccu": 5743,
-      "ccu_per_1k_followers": 452.37
+      "ccu_per_1k_followers": 452.36
     },
     {
       "rank": 3,
       "name_ko": "시즈키 토아",
       "name_en": "Shizuki Toa",
       "unit": "ABYSS",
-      "followers": 150070,
-      "follower_delta": 109953,
-      "follower_per_day": 2129.8,
+      "followers": 150073,
+      "follower_delta": 109956,
+      "follower_per_day": 2129.5,
       "n_sessions": 48,
       "n_live_points": 1402,
       "peak_ccu": 62637,
       "avg_ccu": 6450,
-      "ccu_per_1k_followers": 417.39
+      "ccu_per_1k_followers": 417.38
     },
     {
       "rank": 4,
       "name_ko": "하나요 히요리",
       "name_en": "Hanayo Hiyori",
       "unit": "ABYSS",
-      "followers": 173151,
-      "follower_delta": 133993,
-      "follower_per_day": 2595.4,
+      "followers": 173154,
+      "follower_delta": 133996,
+      "follower_per_day": 2595.1,
       "n_sessions": 53,
-      "n_live_points": 1329,
+      "n_live_points": 1330,
       "peak_ccu": 60712,
-      "avg_ccu": 14710,
-      "ccu_per_1k_followers": 350.63
+      "avg_ccu": 14709,
+      "ccu_per_1k_followers": 350.62
     },
     {
       "rank": 5,
@@ -101,8 +101,8 @@
       "name_ko": "아라하시 타비",
       "name_en": "Arahashi Tabi",
       "unit": "UNIVERSE",
-      "followers": 284584,
-      "follower_delta": 29258,
+      "followers": 284583,
+      "follower_delta": 29257,
       "follower_per_day": 255.5,
       "n_sessions": 183,
       "n_live_points": 3515,
@@ -157,8 +157,8 @@
       "name_ko": "아오쿠모 린",
       "name_en": "Aokumo Rin",
       "unit": "CLICHE",
-      "followers": 248207,
-      "follower_delta": 29107,
+      "followers": 248208,
+      "follower_delta": 29108,
       "follower_per_day": 254.2,
       "n_sessions": 153,
       "n_live_points": 2378,
@@ -173,7 +173,7 @@
       "unit": "UNIVERSE",
       "followers": 282312,
       "follower_delta": 29410,
-      "follower_per_day": 256.9,
+      "follower_per_day": 256.8,
       "n_sessions": 134,
       "n_live_points": 2120,
       "peak_ccu": 18587,
@@ -201,7 +201,7 @@
       "unit": "UNIVERSE",
       "followers": 256675,
       "follower_delta": 19827,
-      "follower_per_day": 173.2,
+      "follower_per_day": 173.1,
       "n_sessions": 192,
       "n_live_points": 3111,
       "peak_ccu": 13185,
@@ -213,8 +213,8 @@
       "name_ko": "아야츠노 유니",
       "name_en": "Ayatsuno Yuni",
       "unit": "EVERYS",
-      "followers": 326417,
-      "follower_delta": 24497,
+      "followers": 326416,
+      "follower_delta": 24496,
       "follower_per_day": 213.9,
       "n_sessions": 164,
       "n_live_points": 3092,
@@ -1153,10 +1153,10 @@
       "name_en": "Hanayo Hiyori",
       "unit": "ABYSS",
       "start_kst": "2026-12-05 02:36",
-      "observed_min": 20.8,
-      "n_points": 3,
+      "observed_min": 31.1,
+      "n_points": 4,
       "peak_ccu": 13349,
-      "avg_ccu": 13092,
+      "avg_ccu": 13010,
       "title": "흐으어어어엇",
       "category": "마인크래프트"
     },
@@ -88346,6 +88346,10 @@
         [
           "2026-12-05 02:57",
           13212
+        ],
+        [
+          "2026-12-05 03:07",
+          12764
         ]
       ]
     },

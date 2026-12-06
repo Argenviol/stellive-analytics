@@ -1,28 +1,28 @@
 {
   "meta": {
-    "fetched_at": "2026-12-06T05:12:52.459806+00:00",
-    "n_snapshots": 162911,
+    "fetched_at": "2026-12-06T05:14:21.180983+00:00",
+    "n_snapshots": 162926,
     "n_members": 15,
     "span": [
       "2026-08-12T05:55:39.176Z",
-      "2026-12-06T05:12:52.459806+00:00"
+      "2026-12-06T05:14:21.180983+00:00"
     ],
     "interval_min": 10,
     "source": "Chzzk 비공식 API (channels + polling live-status)",
     "note": "동시시청자는 소급 수집 불가. 이 파일은 계속 자라는 시계열이다."
   },
   "coverage": {
-    "n_snapshots": 149645,
-    "n_timepoints": 12548,
-    "span_hours": 2783.29,
-    "observed_hours": 2155.53,
-    "coverage_ratio": 0.774,
+    "n_snapshots": 149659,
+    "n_timepoints": 12549,
+    "span_hours": 2783.31,
+    "observed_hours": 2155.7,
+    "coverage_ratio": 0.775,
     "largest_gap_hours": 21.81,
-    "n_live_rows": 33459,
+    "n_live_rows": 33460,
     "members": 14,
     "members_tracked": 14,
     "first": "2026-08-12T05:55:39.176000+00:00",
-    "last": "2026-12-06T05:12:52.459806+00:00"
+    "last": "2026-12-06T05:14:21.180983+00:00"
   },
   "enough_coverage": true,
   "members": [
@@ -33,7 +33,7 @@
       "unit": "ABYSS",
       "followers": 190026,
       "follower_delta": 148818,
-      "follower_per_day": 2802.8,
+      "follower_per_day": 2802.7,
       "n_sessions": 48,
       "n_live_points": 1176,
       "peak_ccu": 79149,
@@ -47,7 +47,7 @@
       "unit": "ABYSS",
       "followers": 150563,
       "follower_delta": 110395,
-      "follower_per_day": 2079.2,
+      "follower_per_day": 2079.1,
       "n_sessions": 50,
       "n_live_points": 1505,
       "peak_ccu": 67950,
@@ -61,7 +61,7 @@
       "unit": "ABYSS",
       "followers": 150375,
       "follower_delta": 110258,
-      "follower_per_day": 2076.6,
+      "follower_per_day": 2076.5,
       "n_sessions": 49,
       "n_live_points": 1426,
       "peak_ccu": 62637,
@@ -217,9 +217,9 @@
       "follower_delta": 24778,
       "follower_per_day": 213.7,
       "n_sessions": 165,
-      "n_live_points": 3111,
+      "n_live_points": 3112,
       "peak_ccu": 12362,
-      "avg_ccu": 3632,
+      "avg_ccu": 3633,
       "ccu_per_1k_followers": 37.84
     }
   ],
@@ -1561,10 +1561,10 @@
       "name_en": "Ayatsuno Yuni",
       "unit": "EVERYS",
       "start_kst": "2026-12-06 11:06",
-      "observed_min": 186.6,
-      "n_points": 19,
+      "observed_min": 188.1,
+      "n_points": 20,
       "peak_ccu": 11503,
-      "avg_ccu": 8424,
+      "avg_ccu": 8385,
       "title": "한국에 왔는 유니 모닝 ",
       "category": "talk"
     },
@@ -66803,6 +66803,10 @@
         [
           "2026-12-06 14:12",
           7654
+        ],
+        [
+          "2026-12-06 14:14",
+          7647
         ]
       ]
     },

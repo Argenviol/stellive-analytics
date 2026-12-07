@@ -1,28 +1,28 @@
 {
   "meta": {
-    "fetched_at": "2026-12-07T18:21:26.652687+00:00",
-    "n_snapshots": 165236,
+    "fetched_at": "2026-12-07T18:31:49.476601+00:00",
+    "n_snapshots": 165251,
     "n_members": 15,
     "span": [
       "2026-08-12T05:55:39.176Z",
-      "2026-12-07T18:21:26.652687+00:00"
+      "2026-12-07T18:31:49.476601+00:00"
     ],
     "interval_min": 10,
     "source": "Chzzk 비공식 API (channels + polling live-status)",
     "note": "동시시청자는 소급 수집 불가. 이 파일은 계속 자라는 시계열이다."
   },
   "coverage": {
-    "n_snapshots": 151815,
-    "n_timepoints": 12703,
-    "span_hours": 2820.43,
-    "observed_hours": 2182.58,
+    "n_snapshots": 151829,
+    "n_timepoints": 12704,
+    "span_hours": 2820.6,
+    "observed_hours": 2182.75,
     "coverage_ratio": 0.774,
     "largest_gap_hours": 21.81,
-    "n_live_rows": 33766,
+    "n_live_rows": 33767,
     "members": 14,
     "members_tracked": 14,
     "first": "2026-08-12T05:55:39.176000+00:00",
-    "last": "2026-12-07T18:21:26.652687+00:00"
+    "last": "2026-12-07T18:31:49.476601+00:00"
   },
   "enough_coverage": true,
   "members": [
@@ -31,56 +31,56 @@
       "name_ko": "토키노 메리",
       "name_en": "Tokino Mary",
       "unit": "ABYSS",
-      "followers": 190482,
-      "follower_delta": 149274,
-      "follower_per_day": 2731.8,
+      "followers": 190486,
+      "follower_delta": 149278,
+      "follower_per_day": 2731.5,
       "n_sessions": 49,
       "n_live_points": 1202,
       "peak_ccu": 79149,
       "avg_ccu": 11832,
-      "ccu_per_1k_followers": 415.52
+      "ccu_per_1k_followers": 415.51
     },
     {
       "rank": 2,
       "name_ko": "코가네 랑",
       "name_en": "Cogane Rang",
       "unit": "ABYSS",
-      "followers": 151195,
-      "follower_delta": 111027,
-      "follower_per_day": 2031.8,
+      "followers": 151199,
+      "follower_delta": 111031,
+      "follower_per_day": 2031.6,
       "n_sessions": 54,
       "n_live_points": 1557,
       "peak_ccu": 67950,
       "avg_ccu": 5648,
-      "ccu_per_1k_followers": 449.42
+      "ccu_per_1k_followers": 449.41
     },
     {
       "rank": 3,
       "name_ko": "시즈키 토아",
       "name_en": "Shizuki Toa",
       "unit": "ABYSS",
-      "followers": 150990,
-      "follower_delta": 110873,
-      "follower_per_day": 2029.0,
+      "followers": 150994,
+      "follower_delta": 110877,
+      "follower_per_day": 2028.8,
       "n_sessions": 51,
       "n_live_points": 1448,
       "peak_ccu": 62637,
       "avg_ccu": 6365,
-      "ccu_per_1k_followers": 414.84
+      "ccu_per_1k_followers": 414.83
     },
     {
       "rank": 4,
       "name_ko": "하나요 히요리",
       "name_en": "Hanayo Hiyori",
       "unit": "ABYSS",
-      "followers": 175043,
-      "follower_delta": 135885,
-      "follower_per_day": 2486.7,
+      "followers": 175049,
+      "follower_delta": 135891,
+      "follower_per_day": 2486.5,
       "n_sessions": 57,
-      "n_live_points": 1400,
+      "n_live_points": 1401,
       "peak_ccu": 60712,
-      "avg_ccu": 14634,
-      "ccu_per_1k_followers": 346.84
+      "avg_ccu": 14631,
+      "ccu_per_1k_followers": 346.83
     },
     {
       "rank": 5,
@@ -115,8 +115,8 @@
       "name_ko": "유즈하 리코",
       "name_en": "Yuzuha Riko",
       "unit": "CLICHE",
-      "followers": 240475,
-      "follower_delta": 31140,
+      "followers": 240474,
+      "follower_delta": 31139,
       "follower_per_day": 265.0,
       "n_sessions": 182,
       "n_live_points": 3420,
@@ -157,8 +157,8 @@
       "name_ko": "아오쿠모 린",
       "name_en": "Aokumo Rin",
       "unit": "CLICHE",
-      "followers": 248798,
-      "follower_delta": 29698,
+      "followers": 248797,
+      "follower_delta": 29697,
       "follower_per_day": 252.7,
       "n_sessions": 156,
       "n_live_points": 2409,
@@ -171,8 +171,8 @@
       "name_ko": "아카네 리제",
       "name_en": "Akane Lize",
       "unit": "UNIVERSE",
-      "followers": 282874,
-      "follower_delta": 29972,
+      "followers": 282875,
+      "follower_delta": 29973,
       "follower_per_day": 255.0,
       "n_sessions": 137,
       "n_live_points": 2150,
@@ -1501,10 +1501,10 @@
       "name_en": "Hanayo Hiyori",
       "unit": "ABYSS",
       "start_kst": "2026-12-07 23:32",
-      "observed_min": 228.7,
-      "n_points": 23,
+      "observed_min": 239.1,
+      "n_points": 24,
       "peak_ccu": 11964,
-      "avg_ccu": 11059,
+      "avg_ccu": 11013,
       "title": "월요일 합방하나요?(w.랑)",
       "category": "종합 게임"
     },
@@ -90322,6 +90322,10 @@
         [
           "2026-12-08 03:21",
           10125
+        ],
+        [
+          "2026-12-08 03:31",
+          9954
         ]
       ]
     },

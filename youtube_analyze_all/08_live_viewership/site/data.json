@@ -1,28 +1,28 @@
 {
   "meta": {
-    "fetched_at": "2026-12-07T07:13:30.496890+00:00",
-    "n_snapshots": 164696,
+    "fetched_at": "2026-12-07T07:23:54.023353+00:00",
+    "n_snapshots": 164711,
     "n_members": 15,
     "span": [
       "2026-08-12T05:55:39.176Z",
-      "2026-12-07T07:13:30.496890+00:00"
+      "2026-12-07T07:23:54.023353+00:00"
     ],
     "interval_min": 10,
     "source": "Chzzk 비공식 API (channels + polling live-status)",
     "note": "동시시청자는 소급 수집 불가. 이 파일은 계속 자라는 시계열이다."
   },
   "coverage": {
-    "n_snapshots": 151311,
-    "n_timepoints": 12667,
-    "span_hours": 2809.3,
-    "observed_hours": 2176.31,
+    "n_snapshots": 151325,
+    "n_timepoints": 12668,
+    "span_hours": 2809.47,
+    "observed_hours": 2176.49,
     "coverage_ratio": 0.775,
     "largest_gap_hours": 21.81,
-    "n_live_rows": 33645,
+    "n_live_rows": 33646,
     "members": 14,
     "members_tracked": 14,
     "first": "2026-08-12T05:55:39.176000+00:00",
-    "last": "2026-12-07T07:13:30.496890+00:00"
+    "last": "2026-12-07T07:23:54.023353+00:00"
   },
   "enough_coverage": true,
   "members": [
@@ -31,51 +31,51 @@
       "name_ko": "토키노 메리",
       "name_en": "Tokino Mary",
       "unit": "ABYSS",
-      "followers": 190337,
-      "follower_delta": 149129,
-      "follower_per_day": 2752.5,
+      "followers": 190339,
+      "follower_delta": 149131,
+      "follower_per_day": 2752.1,
       "n_sessions": 49,
       "n_live_points": 1202,
       "peak_ccu": 79149,
       "avg_ccu": 11832,
-      "ccu_per_1k_followers": 415.84
+      "ccu_per_1k_followers": 415.83
     },
     {
       "rank": 2,
       "name_ko": "코가네 랑",
       "name_en": "Cogane Rang",
       "unit": "ABYSS",
-      "followers": 150922,
-      "follower_delta": 110754,
-      "follower_per_day": 2044.2,
+      "followers": 150934,
+      "follower_delta": 110766,
+      "follower_per_day": 2044.1,
       "n_sessions": 53,
-      "n_live_points": 1535,
+      "n_live_points": 1536,
       "peak_ccu": 67950,
-      "avg_ccu": 5654,
-      "ccu_per_1k_followers": 450.23
+      "avg_ccu": 5655,
+      "ccu_per_1k_followers": 450.2
     },
     {
       "rank": 3,
       "name_ko": "시즈키 토아",
       "name_en": "Shizuki Toa",
       "unit": "ABYSS",
-      "followers": 150676,
-      "follower_delta": 110559,
-      "follower_per_day": 2040.6,
+      "followers": 150679,
+      "follower_delta": 110562,
+      "follower_per_day": 2040.4,
       "n_sessions": 49,
       "n_live_points": 1426,
       "peak_ccu": 62637,
       "avg_ccu": 6405,
-      "ccu_per_1k_followers": 415.71
+      "ccu_per_1k_followers": 415.7
     },
     {
       "rank": 4,
       "name_ko": "하나요 히요리",
       "name_en": "Hanayo Hiyori",
       "unit": "ABYSS",
-      "followers": 174659,
-      "follower_delta": 135501,
-      "follower_per_day": 2500.9,
+      "followers": 174662,
+      "follower_delta": 135504,
+      "follower_per_day": 2500.7,
       "n_sessions": 56,
       "n_live_points": 1377,
       "peak_ccu": 60712,
@@ -87,8 +87,8 @@
       "name_ko": "사키하네 후야",
       "name_en": "Sakihane Huya",
       "unit": "EVERYS",
-      "followers": 186343,
-      "follower_delta": 29602,
+      "followers": 186345,
+      "follower_delta": 29604,
       "follower_per_day": 252.9,
       "n_sessions": 118,
       "n_live_points": 2156,
@@ -115,8 +115,8 @@
       "name_ko": "유즈하 리코",
       "name_en": "Yuzuha Riko",
       "unit": "CLICHE",
-      "followers": 240365,
-      "follower_delta": 31030,
+      "followers": 240366,
+      "follower_delta": 31031,
       "follower_per_day": 265.1,
       "n_sessions": 182,
       "n_live_points": 3420,
@@ -129,8 +129,8 @@
       "name_ko": "네네코 마시로",
       "name_en": "Neneko Mashiro",
       "unit": "UNIVERSE",
-      "followers": 234474,
-      "follower_delta": 24655,
+      "followers": 234475,
+      "follower_delta": 24656,
       "follower_per_day": 210.6,
       "n_sessions": 157,
       "n_live_points": 2135,
@@ -143,8 +143,8 @@
       "name_ko": "하나코 나나",
       "name_en": "Hanako Nana",
       "unit": "CLICHE",
-      "followers": 241756,
-      "follower_delta": 34330,
+      "followers": 241758,
+      "follower_delta": 34332,
       "follower_per_day": 293.3,
       "n_sessions": 158,
       "n_live_points": 2754,
@@ -157,8 +157,8 @@
       "name_ko": "아오쿠모 린",
       "name_en": "Aokumo Rin",
       "unit": "CLICHE",
-      "followers": 248672,
-      "follower_delta": 29572,
+      "followers": 248673,
+      "follower_delta": 29573,
       "follower_per_day": 252.6,
       "n_sessions": 155,
       "n_live_points": 2405,
@@ -171,8 +171,8 @@
       "name_ko": "아카네 리제",
       "name_en": "Akane Lize",
       "unit": "UNIVERSE",
-      "followers": 282721,
-      "follower_delta": 29819,
+      "followers": 282722,
+      "follower_delta": 29820,
       "follower_per_day": 254.7,
       "n_sessions": 136,
       "n_live_points": 2140,
@@ -185,8 +185,8 @@
       "name_ko": "텐코 시부키",
       "name_en": "Tenko Shibuki",
       "unit": "CLICHE",
-      "followers": 267917,
-      "follower_delta": 26800,
+      "followers": 267919,
+      "follower_delta": 26802,
       "follower_per_day": 229.0,
       "n_sessions": 169,
       "n_live_points": 3242,
@@ -213,8 +213,8 @@
       "name_ko": "아야츠노 유니",
       "name_en": "Ayatsuno Yuni",
       "unit": "EVERYS",
-      "followers": 326902,
-      "follower_delta": 24982,
+      "followers": 326904,
+      "follower_delta": 24984,
       "follower_per_day": 213.4,
       "n_sessions": 165,
       "n_live_points": 3144,
@@ -4953,18 +4953,6 @@
       "category": "Grand Theft Auto V"
     },
     {
-      "name_ko": "토키노 메리",
-      "name_en": "Tokino Mary",
-      "unit": "ABYSS",
-      "start_kst": "2026-12-02 21:08",
-      "observed_min": 104.1,
-      "n_points": 11,
-      "peak_ccu": 6324,
-      "avg_ccu": 6118,
-      "title": "안뇽~?! 하세용?!",
-      "category": "마인크래프트"
-    },
-    {
       "name_ko": "코가네 랑",
       "name_en": "Cogane Rang",
       "unit": "ABYSS",
@@ -4974,6 +4962,18 @@
       "peak_ccu": 6324,
       "avg_ccu": 4929,
       "title": "7부 네모호랑이",
+      "category": "마인크래프트"
+    },
+    {
+      "name_ko": "토키노 메리",
+      "name_en": "Tokino Mary",
+      "unit": "ABYSS",
+      "start_kst": "2026-12-02 21:08",
+      "observed_min": 104.1,
+      "n_points": 11,
+      "peak_ccu": 6324,
+      "avg_ccu": 6118,
+      "title": "안뇽~?! 하세용?!",
       "category": "마인크래프트"
     },
     {
@@ -5085,18 +5085,6 @@
       "category": "이터널 리턴"
     },
     {
-      "name_ko": "코가네 랑",
-      "name_en": "Cogane Rang",
-      "unit": "ABYSS",
-      "start_kst": "2026-11-13 05:35",
-      "observed_min": 217.5,
-      "n_points": 22,
-      "peak_ccu": 6251,
-      "avg_ccu": 5237,
-      "title": "건실하게 굴파는 호랑이.",
-      "category": "마인크래프트"
-    },
-    {
       "name_ko": "아야츠노 유니",
       "name_en": "Ayatsuno Yuni",
       "unit": "EVERYS",
@@ -5107,6 +5095,18 @@
       "avg_ccu": 3870,
       "title": " [죵쬐컵] 팁 뽑기 하는날 !!!! ",
       "category": "리그 오브 레전드"
+    },
+    {
+      "name_ko": "코가네 랑",
+      "name_en": "Cogane Rang",
+      "unit": "ABYSS",
+      "start_kst": "2026-11-13 05:35",
+      "observed_min": 217.5,
+      "n_points": 22,
+      "peak_ccu": 6251,
+      "avg_ccu": 5237,
+      "title": "건실하게 굴파는 호랑이.",
+      "category": "마인크래프트"
     },
     {
       "name_ko": "시즈키 토아",
@@ -5443,6 +5443,18 @@
       "avg_ccu": 5525,
       "title": "스텔 마끼끼땨",
       "category": "마인크래프트"
+    },
+    {
+      "name_ko": "코가네 랑",
+      "name_en": "Cogane Rang",
+      "unit": "ABYSS",
+      "start_kst": "2026-12-07 15:31",
+      "observed_min": 52.0,
+      "n_points": 6,
+      "peak_ccu": 6043,
+      "avg_ccu": 4040,
+      "title": "월요일입니닷~~~!!!!!!",
+      "category": "talk"
     },
     {
       "name_ko": "아오쿠모 린",
@@ -6393,18 +6405,6 @@
       "category": "talk"
     },
     {
-      "name_ko": "아라하시 타비",
-      "name_en": "Arahashi Tabi",
-      "unit": "UNIVERSE",
-      "start_kst": "2026-11-23 19:04",
-      "observed_min": 332.1,
-      "n_points": 33,
-      "peak_ccu": 5678,
-      "avg_ccu": 3637,
-      "title": "따삐삐데수",
-      "category": "talk"
-    },
-    {
       "name_ko": "시라유키 히나",
       "name_en": "Shirayuki Hina",
       "unit": "UNIVERSE",
@@ -6417,15 +6417,15 @@
       "category": "talk"
     },
     {
-      "name_ko": "네네코 마시로",
-      "name_en": "Neneko Mashiro",
+      "name_ko": "아라하시 타비",
+      "name_en": "Arahashi Tabi",
       "unit": "UNIVERSE",
-      "start_kst": "2026-11-13 15:57",
-      "observed_min": 41.3,
-      "n_points": 5,
-      "peak_ccu": 5665,
-      "avg_ccu": 4002,
-      "title": "멍멍",
+      "start_kst": "2026-11-23 19:04",
+      "observed_min": 332.1,
+      "n_points": 33,
+      "peak_ccu": 5678,
+      "avg_ccu": 3637,
+      "title": "따삐삐데수",
       "category": "talk"
     },
     {
@@ -6439,6 +6439,18 @@
       "avg_ccu": 4558,
       "title": "[봉누도 2] 오늘의 황천길",
       "category": "Grand Theft Auto V"
+    },
+    {
+      "name_ko": "네네코 마시로",
+      "name_en": "Neneko Mashiro",
+      "unit": "UNIVERSE",
+      "start_kst": "2026-11-13 15:57",
+      "observed_min": 41.3,
+      "n_points": 5,
+      "peak_ccu": 5665,
+      "avg_ccu": 4002,
+      "title": "멍멍",
+      "category": "talk"
     },
     {
       "name_ko": "하나코 나나",
@@ -6549,18 +6561,6 @@
       "category": "talk"
     },
     {
-      "name_ko": "시라유키 히나",
-      "name_en": "Shirayuki Hina",
-      "unit": "UNIVERSE",
-      "start_kst": "2026-08-19 20:37",
-      "observed_min": 23.9,
-      "n_points": 2,
-      "peak_ccu": 5624,
-      "avg_ccu": 5205,
-      "title": "8시 봉누도 설명회 보기",
-      "category": "talk"
-    },
-    {
       "name_ko": "텐코 시부키",
       "name_en": "Tenko Shibuki",
       "unit": "CLICHE",
@@ -6570,6 +6570,18 @@
       "peak_ccu": 5624,
       "avg_ccu": 4490,
       "title": "부키왔다!!!!!!!!!!!!!!!!",
+      "category": "talk"
+    },
+    {
+      "name_ko": "시라유키 히나",
+      "name_en": "Shirayuki Hina",
+      "unit": "UNIVERSE",
+      "start_kst": "2026-08-19 20:37",
+      "observed_min": 23.9,
+      "n_points": 2,
+      "peak_ccu": 5624,
+      "avg_ccu": 5205,
+      "title": "8시 봉누도 설명회 보기",
       "category": "talk"
     },
     {
@@ -6744,24 +6756,24 @@
       "name_ko": "아오쿠모 린",
       "name_en": "Aokumo Rin",
       "unit": "CLICHE",
-      "start_kst": "2026-11-30 22:07",
-      "observed_min": 197.3,
-      "n_points": 20,
-      "peak_ccu": 5574,
-      "avg_ccu": 4184,
-      "title": "떼잉 코막혀",
-      "category": "talk"
-    },
-    {
-      "name_ko": "아오쿠모 린",
-      "name_en": "Aokumo Rin",
-      "unit": "CLICHE",
       "start_kst": "2026-11-03 19:53",
       "observed_min": 124.5,
       "n_points": 13,
       "peak_ccu": 5574,
       "avg_ccu": 3988,
       "title": "공사 인원을 구했다",
+      "category": "talk"
+    },
+    {
+      "name_ko": "아오쿠모 린",
+      "name_en": "Aokumo Rin",
+      "unit": "CLICHE",
+      "start_kst": "2026-11-30 22:07",
+      "observed_min": 197.3,
+      "n_points": 20,
+      "peak_ccu": 5574,
+      "avg_ccu": 4184,
+      "title": "떼잉 코막혀",
       "category": "talk"
     },
     {
@@ -6774,18 +6786,6 @@
       "peak_ccu": 5573,
       "avg_ccu": 4159,
       "title": "따비랑 뽀뽀할 사람",
-      "category": "talk"
-    },
-    {
-      "name_ko": "코가네 랑",
-      "name_en": "Cogane Rang",
-      "unit": "ABYSS",
-      "start_kst": "2026-12-07 15:31",
-      "observed_min": 41.6,
-      "n_points": 5,
-      "peak_ccu": 5563,
-      "avg_ccu": 3640,
-      "title": "월요일입니닷~~~!!!!!!",
       "category": "talk"
     },
     {
@@ -8109,18 +8109,6 @@
       "category": "talk"
     },
     {
-      "name_ko": "하나코 나나",
-      "name_en": "Hanako Nana",
-      "unit": "CLICHE",
-      "start_kst": "2026-10-13 17:47",
-      "observed_min": 328.5,
-      "n_points": 33,
-      "peak_ccu": 5017,
-      "avg_ccu": 4390,
-      "title": "벌써 10월 중순이야?",
-      "category": "talk"
-    },
-    {
       "name_ko": "텐코 시부키",
       "name_en": "Tenko Shibuki",
       "unit": "CLICHE",
@@ -8131,6 +8119,18 @@
       "avg_ccu": 4116,
       "title": "춥고싶어 더 롱 다크",
       "category": "더 롱 다크"
+    },
+    {
+      "name_ko": "하나코 나나",
+      "name_en": "Hanako Nana",
+      "unit": "CLICHE",
+      "start_kst": "2026-10-13 17:47",
+      "observed_min": 328.5,
+      "n_points": 33,
+      "peak_ccu": 5017,
+      "avg_ccu": 4390,
+      "title": "벌써 10월 중순이야?",
+      "category": "talk"
     },
     {
       "name_ko": "아야츠노 유니",
@@ -73308,6 +73308,10 @@
         [
           "2026-12-07 16:13",
           5563
+        ],
+        [
+          "2026-12-07 16:23",
+          6043
         ]
       ]
     },

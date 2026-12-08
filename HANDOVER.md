@@ -29,7 +29,7 @@
 
 | # | 할 일 | 방법 · 완료 기준 |
 |---|---|---|
-| 0 | **재편 작업 마무리** — 구조·워크플로는 끝났다. 남은 것: ① 디시 스텔라이브 갤러리 과거분(9/17~10/18)은 2026-12-08 `collect-community`(task dcinside, gallery stellive, since 2026-09-17, until 2026-10-18)로 받았다 — 실행이 끝난 뒤 `analyze-community` 결과(`dc_reaction.md`·H3) 확인 ② `collect/vtuber_roster.csv` 에 확인된 버튜버 채널 올리기(H5) ③ 아카라이브·펨코·X·인스타·스레드는 운영자가 저장해 오면 같은 틀로 합친다(막힌 곳은 우회하지 않는다) | 수집은 Actions `collect-community`(주간+수동)·`collect-vtubers`(매시간), 분석은 `analyze-community`. 설명은 `collect/README.md`·`analysis/README.md`. 알려진 한계: 다시보기 채팅은 초당 ~20건에서 잘려 4기 데뷔 방송 채팅 수는 하한 |
+| 0 | **재편 작업 마무리** — 구조·워크플로는 끝났다. 남은 것: ① 디시 스텔라이브 갤러리 과거분(9/17~10/18)은 2026-12-08 `collect-community`(task dcinside, gallery stellive, since 2026-09-17, until 2026-10-18)로 받는다(첫 실행은 파일이 100MB를 넘어 저장 실패 → 압축 저장으로 바꿔 다시 실행) — 실행이 끝난 뒤 `analyze-community` 결과(`dc_reaction.md`·H3) 확인 ② `collect/vtuber_roster.csv` 에 확인된 버튜버 채널 올리기(H5) ③ 아카라이브·펨코·X·인스타·스레드는 운영자가 저장해 오면 같은 틀로 합친다(막힌 곳은 우회하지 않는다) | 수집은 Actions `collect-community`(주간+수동)·`collect-vtubers`(매시간), 분석은 `analyze-community`. 설명은 `collect/README.md`·`analysis/README.md`. 알려진 한계: 다시보기 채팅은 초당 ~20건에서 잘려 4기 데뷔 방송 채팅 수는 하한 |
 | 0.5 | **스텔 DB 이용 분석 자동 갱신** — `analysis/steldb_usage.py`(결과 `out/steldb_usage.md`)는 `collect/data/steldb_usage.json` 스냅샷을 읽는다 | 저장소 Settings → Secrets → Actions 에 `STELDB_SUPABASE_URL`·`STELDB_SUPABASE_KEY`(스텔 DB Supabase service_role)를 넣으면 `analyze-community`(매주 일요일)가 Supabase 함수 `stel_usage_export()` 로 새로 받는다. 없으면 지난 스냅샷 유지 |
 | 1 | 유즈하 리코 Topic 채널 확인 — 주석엔 있다는데 검색 결과는 없음 | 실제 채널이 있으면 `02_cover_song_ranking/collect.py` 의 `TOPIC_SEED` 에 채널 ID 추가 |
 | 2 | ABYSS 를 01 분석·05 순위에 넣기 | 01: 최근 영상 5개(`MIN_RECENT_VIDEOS`)가 쌓이면 자동 편입 — 그 daily 뒤 리포트 "제외" 문구와 순위 확인. 05: 영상이 3개(`MIN_SAMPLE_VIDEOS`) 넘게 쌓이면 인기 영상 기준으로 다시 뽑아 라벨링하고 옛 120행(sid 331~450)을 바꾼다. 12 데뷔 이벤트의 배수는 데뷔 뒤 방송이 쌓이면 저절로 계산된다 |
@@ -126,7 +126,7 @@
 
 | 날짜 | 달라진 것 |
 |---|---|
-| 2026-12-08 | 디시 수집에 `--until`(받은 최근 구간을 건너뛰고 과거만)·워크플로 입력 `until`·`gallery`, Actions `checkout@v5`·`setup-python@v6`(Node 24). 3D 데뷔 날짜 보강은 치지직 API가 작업 환경에서 막혀 못 함(유튜브 3D 데뷔 영상 공개일은 방송일과 달라 쓰지 않음) |
+| 2026-12-08 | 디시 수집에 `--until`(받은 최근 구간을 건너뛰고 과거만)·워크플로 입력 `until`·`gallery`, Actions `checkout@v5`·`setup-python@v6`(Node 24). 3D 데뷔 날짜 보강은 치지직 API가 작업 환경에서 막혀 못 함(유튜브 3D 데뷔 영상 공개일은 방송일과 달라 쓰지 않음). `dc_posts`·`live_chat_user_hours`는 `.csv.gz`로 저장(풀면 GitHub 100MB 한도를 넘는다) |
 | 2026-11-07 | 수집·분석 분리(`collect/`·`analysis/`)와 워크플로 3개(`collect-community`·`collect-vtubers`·`analyze-community`), 디시·채팅·전체 버튜버·애니 수집기, 분석 7종(`origin_of_viewers`·`dc_reaction`·`hypotheses`·`shorts_formats`·`shorts_first_movers`·`cover_reaction`·`cover_watch`), `collect-shorts`·`collect-live-chat` 추가. 다시보기 채팅 포화(초당 ~20건) 확인 |
 | 2026-11-07 | 삭제한 호요·DART·커머스 문구가 남은 12 날짜별 리포트 60개를 `결과물/_이전/12_event_impact/` 에서 지움(이 프로젝트만 예외 — 옛 문구가 그대로 남아 있어서). 이 날까지 12 리포트는 11/06 판 |
 | 2026-11-06 | 09 DART·10 게임·11 팬 커머스와 그 앱 페이지·monthly 그룹·`DART_API_KEY` 삭제, 12 이벤트 임팩트에서 호요·DART·커머스 렌즈 제거(15→12개 렌즈), 게임 리포트 폐지. `자료_점검_및_분석계획.md` 추가 |

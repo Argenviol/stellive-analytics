@@ -1,28 +1,28 @@
 {
   "meta": {
-    "fetched_at": "2026-12-08T16:37:54.110801+00:00",
-    "n_snapshots": 166031,
+    "fetched_at": "2026-12-08T16:48:15.912024+00:00",
+    "n_snapshots": 166046,
     "n_members": 15,
     "span": [
       "2026-08-12T05:55:39.176Z",
-      "2026-12-08T16:37:54.110801+00:00"
+      "2026-12-08T16:48:15.912024+00:00"
     ],
     "interval_min": 10,
     "source": "Chzzk 비공식 API (channels + polling live-status)",
     "note": "동시시청자는 소급 수집 불가. 이 파일은 계속 자라는 시계열이다."
   },
   "coverage": {
-    "n_snapshots": 152557,
-    "n_timepoints": 12756,
-    "span_hours": 2842.7,
-    "observed_hours": 2191.8,
+    "n_snapshots": 152571,
+    "n_timepoints": 12757,
+    "span_hours": 2842.88,
+    "observed_hours": 2191.97,
     "coverage_ratio": 0.771,
     "largest_gap_hours": 21.81,
-    "n_live_rows": 33863,
+    "n_live_rows": 33866,
     "members": 14,
     "members_tracked": 14,
     "first": "2026-08-12T05:55:39.176000+00:00",
-    "last": "2026-12-08T16:37:54.110801+00:00"
+    "last": "2026-12-08T16:48:15.912024+00:00"
   },
   "enough_coverage": true,
   "members": [
@@ -31,64 +31,64 @@
       "name_ko": "토키노 메리",
       "name_en": "Tokino Mary",
       "unit": "ABYSS",
-      "followers": 190758,
-      "follower_delta": 149550,
-      "follower_per_day": 2691.1,
+      "followers": 190761,
+      "follower_delta": 149553,
+      "follower_per_day": 2690.8,
       "n_sessions": 50,
       "n_live_points": 1214,
       "peak_ccu": 79149,
       "avg_ccu": 11793,
-      "ccu_per_1k_followers": 414.92
+      "ccu_per_1k_followers": 414.91
     },
     {
       "rank": 2,
       "name_ko": "코가네 랑",
       "name_en": "Cogane Rang",
       "unit": "ABYSS",
-      "followers": 151309,
-      "follower_delta": 111141,
-      "follower_per_day": 2000.0,
+      "followers": 151312,
+      "follower_delta": 111144,
+      "follower_per_day": 1999.7,
       "n_sessions": 54,
       "n_live_points": 1557,
       "peak_ccu": 67950,
       "avg_ccu": 5648,
-      "ccu_per_1k_followers": 449.08
+      "ccu_per_1k_followers": 449.07
     },
     {
       "rank": 3,
       "name_ko": "시즈키 토아",
       "name_en": "Shizuki Toa",
       "unit": "ABYSS",
-      "followers": 151132,
-      "follower_delta": 111015,
-      "follower_per_day": 1997.7,
+      "followers": 151135,
+      "follower_delta": 111018,
+      "follower_per_day": 1997.5,
       "n_sessions": 51,
       "n_live_points": 1448,
       "peak_ccu": 62637,
       "avg_ccu": 6365,
-      "ccu_per_1k_followers": 414.45
+      "ccu_per_1k_followers": 414.44
     },
     {
       "rank": 4,
       "name_ko": "하나요 히요리",
       "name_en": "Hanayo Hiyori",
       "unit": "ABYSS",
-      "followers": 175393,
-      "follower_delta": 136235,
-      "follower_per_day": 2451.5,
+      "followers": 175400,
+      "follower_delta": 136242,
+      "follower_per_day": 2451.3,
       "n_sessions": 57,
       "n_live_points": 1410,
       "peak_ccu": 60712,
       "avg_ccu": 14596,
-      "ccu_per_1k_followers": 346.15
+      "ccu_per_1k_followers": 346.13
     },
     {
       "rank": 5,
       "name_ko": "사키하네 후야",
       "name_en": "Sakihane Huya",
       "unit": "EVERYS",
-      "followers": 186534,
-      "follower_delta": 29793,
+      "followers": 186536,
+      "follower_delta": 29795,
       "follower_per_day": 251.5,
       "n_sessions": 119,
       "n_live_points": 2162,
@@ -101,8 +101,8 @@
       "name_ko": "아라하시 타비",
       "name_en": "Arahashi Tabi",
       "unit": "UNIVERSE",
-      "followers": 285161,
-      "follower_delta": 29835,
+      "followers": 285163,
+      "follower_delta": 29837,
       "follower_per_day": 251.9,
       "n_sessions": 187,
       "n_live_points": 3578,
@@ -115,8 +115,8 @@
       "name_ko": "유즈하 리코",
       "name_en": "Yuzuha Riko",
       "unit": "CLICHE",
-      "followers": 240632,
-      "follower_delta": 31297,
+      "followers": 240636,
+      "follower_delta": 31301,
       "follower_per_day": 264.2,
       "n_sessions": 183,
       "n_live_points": 3429,
@@ -129,8 +129,8 @@
       "name_ko": "네네코 마시로",
       "name_en": "Neneko Mashiro",
       "unit": "UNIVERSE",
-      "followers": 234689,
-      "follower_delta": 24870,
+      "followers": 234691,
+      "follower_delta": 24872,
       "follower_per_day": 210.0,
       "n_sessions": 159,
       "n_live_points": 2148,
@@ -143,8 +143,8 @@
       "name_ko": "하나코 나나",
       "name_en": "Hanako Nana",
       "unit": "CLICHE",
-      "followers": 242107,
-      "follower_delta": 34681,
+      "followers": 242111,
+      "follower_delta": 34685,
       "follower_per_day": 292.8,
       "n_sessions": 159,
       "n_live_points": 2763,
@@ -157,8 +157,8 @@
       "name_ko": "아오쿠모 린",
       "name_en": "Aokumo Rin",
       "unit": "CLICHE",
-      "followers": 248892,
-      "follower_delta": 29792,
+      "followers": 248894,
+      "follower_delta": 29794,
       "follower_per_day": 251.5,
       "n_sessions": 156,
       "n_live_points": 2409,
@@ -171,13 +171,13 @@
       "name_ko": "아카네 리제",
       "name_en": "Akane Lize",
       "unit": "UNIVERSE",
-      "followers": 283075,
-      "follower_delta": 30173,
-      "follower_per_day": 254.7,
+      "followers": 283083,
+      "follower_delta": 30181,
+      "follower_per_day": 254.8,
       "n_sessions": 138,
-      "n_live_points": 2160,
+      "n_live_points": 2161,
       "peak_ccu": 18587,
-      "avg_ccu": 3528,
+      "avg_ccu": 3529,
       "ccu_per_1k_followers": 65.66
     },
     {
@@ -185,13 +185,13 @@
       "name_ko": "텐코 시부키",
       "name_en": "Tenko Shibuki",
       "unit": "CLICHE",
-      "followers": 268126,
-      "follower_delta": 27009,
+      "followers": 268130,
+      "follower_delta": 27013,
       "follower_per_day": 228.0,
       "n_sessions": 171,
-      "n_live_points": 3255,
+      "n_live_points": 3256,
       "peak_ccu": 15159,
-      "avg_ccu": 5283,
+      "avg_ccu": 5284,
       "ccu_per_1k_followers": 56.54
     },
     {
@@ -199,11 +199,11 @@
       "name_ko": "시라유키 히나",
       "name_en": "Shirayuki Hina",
       "unit": "UNIVERSE",
-      "followers": 257181,
-      "follower_delta": 20333,
+      "followers": 257189,
+      "follower_delta": 20341,
       "follower_per_day": 171.7,
       "n_sessions": 196,
-      "n_live_points": 3164,
+      "n_live_points": 3165,
       "peak_ccu": 13185,
       "avg_ccu": 3298,
       "ccu_per_1k_followers": 51.27
@@ -213,8 +213,8 @@
       "name_ko": "아야츠노 유니",
       "name_en": "Ayatsuno Yuni",
       "unit": "EVERYS",
-      "followers": 327164,
-      "follower_delta": 25244,
+      "followers": 327165,
+      "follower_delta": 25245,
       "follower_per_day": 213.1,
       "n_sessions": 168,
       "n_live_points": 3166,
@@ -4897,10 +4897,10 @@
       "name_en": "Tenko Shibuki",
       "unit": "CLICHE",
       "start_kst": "2026-12-09 00:04",
-      "observed_min": 93.4,
-      "n_points": 10,
+      "observed_min": 103.8,
+      "n_points": 11,
       "peak_ccu": 6370,
-      "avg_ccu": 6127,
+      "avg_ccu": 6105,
       "title": "흥얼흥얼광질타임",
       "category": "마인크래프트"
     },
@@ -9085,10 +9085,10 @@
       "name_en": "Akane Lize",
       "unit": "UNIVERSE",
       "start_kst": "2026-12-09 00:04",
-      "observed_min": 93.4,
-      "n_points": 10,
+      "observed_min": 103.8,
+      "n_points": 11,
       "peak_ccu": 4782,
-      "avg_ccu": 4216,
+      "avg_ccu": 4219,
       "title": "[마르코프] 생존규칙1번 쫄보같이 행동하기. 2번 1번을 지키기",
       "category": "마인크래프트"
     },
@@ -14761,10 +14761,10 @@
       "name_en": "Shirayuki Hina",
       "unit": "UNIVERSE",
       "start_kst": "2026-12-09 00:04",
-      "observed_min": 93.4,
-      "n_points": 10,
+      "observed_min": 103.8,
+      "n_points": 11,
       "peak_ccu": 3457,
-      "avg_ccu": 3263,
+      "avg_ccu": 3269,
       "title": "[마르코프] 히나식 오픈런 하기",
       "category": "마인크래프트"
     },
@@ -31044,6 +31044,10 @@
         [
           "2026-12-09 01:37",
           4336
+        ],
+        [
+          "2026-12-09 01:48",
+          4255
         ]
       ]
     },
@@ -120517,6 +120521,10 @@
         [
           "2026-12-09 01:37",
           3233
+        ],
+        [
+          "2026-12-09 01:48",
+          3327
         ]
       ]
     },
@@ -139339,6 +139347,10 @@
         [
           "2026-12-09 01:37",
           6129
+        ],
+        [
+          "2026-12-09 01:48",
+          5890
         ]
       ]
     },

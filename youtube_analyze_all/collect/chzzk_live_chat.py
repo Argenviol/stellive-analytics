@@ -11,7 +11,7 @@
 
 산출(collect/data/):
   live_chat_minutes.csv      minute_utc, name_ko, chats, unique_chatters, donations, donation_krw, subs, chat_members_max
-  live_chat_user_hours.csv   hour_utc, name_ko, user, chats, donations, donation_krw
+  live_chat_user_hours.csv.gz   hour_utc, name_ko, user, chats, donations, donation_krw
 사용: python collect/chzzk_live_chat.py --minutes 5      (몇 분 동안 돌리고 끝낸다)
 """
 from __future__ import annotations
@@ -35,7 +35,7 @@ from common import config  # noqa: E402
 
 DATA = HERE / "data"
 MIN_CSV = DATA / "live_chat_minutes.csv"
-HOUR_CSV = DATA / "live_chat_user_hours.csv"
+HOUR_CSV = DATA / "live_chat_user_hours.csv.gz"   # 압축(이어 쓰기) — 풀면 곧 100MB를 넘는다
 HEADERS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"}
 WS_URL = "wss://kr-ss1.chat.naver.com/chat"
 CHAT, DONATION, SUB = 1, 10, 11
@@ -99,7 +99,7 @@ class Agg:
         DATA.mkdir(exist_ok=True)
         for rows, path in ((mrows, MIN_CSV), (hrows, HOUR_CSV)):
             if rows:
-                pd.DataFrame(rows).to_csv(path, mode="a", header=not path.exists(), index=False, encoding="utf-8-sig")
+                pd.DataFrame(rows).to_csv(path, mode="a", header=not path.exists(), index=False, encoding="utf-8")
         return len(mrows), len(hrows)
 
 

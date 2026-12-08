@@ -106,7 +106,7 @@ def h3() -> list[str]:
     ab["date"] = ab["t"].dt.strftime("%Y-%m-%d")
     f = ab.groupby(["date", "name_ko"])["followers"].max().unstack().ffill()
     gain = f.diff().sum(axis=1).loc["2026-10-17":"2026-10-31"]
-    dc = _read(CHAT / "dc_posts.csv")
+    dc = _read(CHAT / "dc_posts.csv.gz")
     peak = {"4기 팔로워 일 증가 최대일(치지직)": gain.idxmax() if len(gain) else "—"}
     if not dc.empty and dc["posted_at"].min()[:10] <= "2026-10-17":
         d = dc[dc["title"].str.contains("4기|어비스|토아|히요리|메리|코가네", na=False, regex=True)]
@@ -163,7 +163,7 @@ def h4() -> list[str]:
 
 def h4_live() -> list[str]:
     """생방 집계(collect/chzzk_live_chat.py) — 후원 **금액**과 시청자(고유 id)별 한 시간 채팅 수. 수집을 시작한 뒤 구간만 있다."""
-    mp, hp = CHAT / "live_chat_minutes.csv", CHAT / "live_chat_user_hours.csv"
+    mp, hp = CHAT / "live_chat_minutes.csv", CHAT / "live_chat_user_hours.csv.gz"
     L = ["### 생방 기준 (후원 금액 · 시청자별 한 시간 채팅)", ""]
     if not mp.exists():
         return L + ["아직 쌓이지 않았다 — `collect-live-chat` 이 돌기 시작하면 채워진다.", ""]

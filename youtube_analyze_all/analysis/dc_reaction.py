@@ -1,7 +1,7 @@
 """
 4기 데뷔 전후 디시 갤러리 반응 — 글 수·조회·추천·댓글, 제목에 4기가 언급된 글 수.
 
-자료: collect/data/dc_posts.csv (collect/dcinside.py). 목록에 보이는 값만 쓰며 글쓴이·본문은 없다.
+자료: collect/data/dc_posts.csv.gz (collect/dcinside.py). 목록에 보이는 값만 쓰며 글쓴이·본문은 없다.
 기준: 데뷔 전 3일(10-14~16)과 데뷔 후 7일(10-17~23)을 같은 길이의 일평균으로 비교한다.
 한계: 제목에 이름이 든 글만 센다 — 줄임말·초성·별명은 놓치고(하한), 다른 뜻의 단어(예: '랑')는 섞일 수 있다(상한).
 산출: analysis/out/dc_reaction.md · dc_daily.csv
@@ -17,7 +17,7 @@ import pandas as pd
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 OUT = HERE / "out"
-POSTS = ROOT / "collect" / "data" / "dc_posts.csv"
+POSTS = ROOT / "collect" / "data" / "dc_posts.csv.gz"
 PRE = ("2026-10-14", "2026-10-16")
 POST = ("2026-10-17", "2026-10-23")
 # 제목에서 찾을 말. 한 글자 이름('랑')은 오탐이 커서 '코가네'와 같이 쓰이는 경우만 센다.
@@ -31,7 +31,7 @@ def days(a: str, b: str) -> int:
 def main() -> int:
     OUT.mkdir(exist_ok=True)
     if not POSTS.exists():
-        print("collect/data/dc_posts.csv 가 아직 없다 — collect-community 의 dcinside 를 먼저 실행")
+        print("collect/data/dc_posts.csv.gz 가 아직 없다 — collect-community 의 dcinside 를 먼저 실행")
         return 1
     d = pd.read_csv(POSTS)
     d["date"] = d["posted_at"].str[:10]

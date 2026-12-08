@@ -9,7 +9,7 @@
 호출 사이 0.6초 쉰다. 이미 받은 글은 (gallery, no) 로 건너뛰므로 다시 돌려도 안전하다.
 오류(차단·구조 변경)가 나면 삼키지 않고 멈춘다.
 
-산출: collect/data/dc_posts.csv  (gallery, no, posted_at, subject, title, views, recommends, comments)
+산출: collect/data/dc_posts.csv.gz  (gallery, no, posted_at, subject, title, views, recommends, comments)
 사용: python collect/dcinside.py --gallery stellive --since 2026-10-10
       과거만 더 받기: python collect/dcinside.py --gallery stellive --since 2026-09-17 --until 2026-10-18
 """
@@ -26,7 +26,8 @@ import requests
 from bs4 import BeautifulSoup
 
 HERE = Path(__file__).resolve().parent
-OUT = HERE / "data" / "dc_posts.csv"
+OUT = HERE / "data" / "dc_posts.csv.gz"      # 압축 — 풀면 100MB가 넘어 GitHub 가 받지 않는다(2026-12-08)
+LEGACY = HERE / "data" / "dc_posts.csv"
 # 갤러리 id → 목록 주소. 마이너(mgallery)와 미니(mini) 갤러리는 경로가 다르다.
 GALLERIES = {
     "stellive": "mgallery",        # 스텔라이브 마이너 갤러리
@@ -117,6 +118,11 @@ def find_start_page(s: requests.Session, gallery: str, since: str) -> int:
     return lo
 
 
+def save(df: pd.DataFrame) -> None:
+    df.to_csv(OUT, index=False, encoding="utf-8")
+    LEGACY.unlink(missing_ok=True)
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--gallery", required=True, choices=list(GALLERIES))
@@ -127,7 +133,8 @@ def main() -> int:
 
     s = requests.Session()
     s.headers.update(HEADERS)
-    have = pd.read_csv(OUT) if OUT.exists() else pd.DataFrame(columns=COLS)
+    src = OUT if OUT.exists() else LEGACY
+    have = pd.read_csv(src) if src.exists() else pd.DataFrame(columns=COLS)
     seen = set(zip(have["gallery"], have["no"]))
     start = find_start_page(s, a.gallery, a.since)
     if a.until:   # until 이후 글만 있는 페이지들은 이미 받았다 — 그 끝부터 걷는다
@@ -147,11 +154,11 @@ def main() -> int:
         seen |= {(r["gallery"], r["no"]) for r in rows}
         if page % 20 == 0:                                  # 중간 저장 — 끊겨도 남는다
             have = pd.concat([have, pd.DataFrame(new, columns=COLS)], ignore_index=True).drop_duplicates(["gallery", "no"])
-            have.to_csv(OUT, index=False, encoding="utf-8-sig")
+            save(have)
             new = []
             print(f"  p{page} ({oldest(rows)}) 누적 {len(have):,}")
     have = pd.concat([have, pd.DataFrame(new, columns=COLS)], ignore_index=True).drop_duplicates(["gallery", "no"])
-    have.to_csv(OUT, index=False, encoding="utf-8-sig")
+    save(have)
     print(f"{a.gallery}: 저장 {len(have[have.gallery == a.gallery]):,}글 ({OUT.name})")
     return 0
 

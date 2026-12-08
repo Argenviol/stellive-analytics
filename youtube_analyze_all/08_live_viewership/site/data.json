@@ -1,28 +1,28 @@
 {
   "meta": {
-    "fetched_at": "2026-12-08T17:40:12.268048+00:00",
-    "n_snapshots": 166121,
+    "fetched_at": "2026-12-08T17:50:34.309913+00:00",
+    "n_snapshots": 166136,
     "n_members": 15,
     "span": [
       "2026-08-12T05:55:39.176Z",
-      "2026-12-08T17:40:12.268048+00:00"
+      "2026-12-08T17:50:34.309913+00:00"
     ],
     "interval_min": 10,
     "source": "Chzzk 비공식 API (channels + polling live-status)",
     "note": "동시시청자는 소급 수집 불가. 이 파일은 계속 자라는 시계열이다."
   },
   "coverage": {
-    "n_snapshots": 152641,
-    "n_timepoints": 12762,
-    "span_hours": 2843.74,
-    "observed_hours": 2192.83,
+    "n_snapshots": 152655,
+    "n_timepoints": 12763,
+    "span_hours": 2843.92,
+    "observed_hours": 2193.0,
     "coverage_ratio": 0.771,
     "largest_gap_hours": 21.81,
-    "n_live_rows": 33876,
+    "n_live_rows": 33877,
     "members": 14,
     "members_tracked": 14,
     "first": "2026-08-12T05:55:39.176000+00:00",
-    "last": "2026-12-08T17:40:12.268048+00:00"
+    "last": "2026-12-08T17:50:34.309913+00:00"
   },
   "enough_coverage": true,
   "members": [
@@ -33,7 +33,7 @@
       "unit": "ABYSS",
       "followers": 190774,
       "follower_delta": 149566,
-      "follower_per_day": 2689.3,
+      "follower_per_day": 2689.0,
       "n_sessions": 50,
       "n_live_points": 1214,
       "peak_ccu": 79149,
@@ -47,7 +47,7 @@
       "unit": "ABYSS",
       "followers": 151318,
       "follower_delta": 111150,
-      "follower_per_day": 1998.6,
+      "follower_per_day": 1998.3,
       "n_sessions": 54,
       "n_live_points": 1557,
       "peak_ccu": 67950,
@@ -61,7 +61,7 @@
       "unit": "ABYSS",
       "followers": 151142,
       "follower_delta": 111025,
-      "follower_per_day": 1996.3,
+      "follower_per_day": 1996.1,
       "n_sessions": 51,
       "n_live_points": 1448,
       "peak_ccu": 62637,
@@ -73,9 +73,9 @@
       "name_ko": "하나요 히요리",
       "name_en": "Hanayo Hiyori",
       "unit": "ABYSS",
-      "followers": 175417,
-      "follower_delta": 136259,
-      "follower_per_day": 2450.0,
+      "followers": 175419,
+      "follower_delta": 136261,
+      "follower_per_day": 2449.8,
       "n_sessions": 57,
       "n_live_points": 1410,
       "peak_ccu": 60712,
@@ -129,8 +129,8 @@
       "name_ko": "네네코 마시로",
       "name_en": "Neneko Mashiro",
       "unit": "UNIVERSE",
-      "followers": 234693,
-      "follower_delta": 24874,
+      "followers": 234694,
+      "follower_delta": 24875,
       "follower_per_day": 209.9,
       "n_sessions": 159,
       "n_live_points": 2148,
@@ -145,7 +145,7 @@
       "unit": "CLICHE",
       "followers": 242114,
       "follower_delta": 34688,
-      "follower_per_day": 292.8,
+      "follower_per_day": 292.7,
       "n_sessions": 159,
       "n_live_points": 2763,
       "peak_ccu": 24385,
@@ -171,13 +171,13 @@
       "name_ko": "아카네 리제",
       "name_en": "Akane Lize",
       "unit": "UNIVERSE",
-      "followers": 283106,
-      "follower_delta": 30204,
+      "followers": 283108,
+      "follower_delta": 30206,
       "follower_per_day": 254.9,
       "n_sessions": 138,
-      "n_live_points": 2166,
+      "n_live_points": 2167,
       "peak_ccu": 18587,
-      "avg_ccu": 3531,
+      "avg_ccu": 3532,
       "ccu_per_1k_followers": 65.65
     },
     {
@@ -199,8 +199,8 @@
       "name_ko": "시라유키 히나",
       "name_en": "Shirayuki Hina",
       "unit": "UNIVERSE",
-      "followers": 257192,
-      "follower_delta": 20344,
+      "followers": 257193,
+      "follower_delta": 20345,
       "follower_per_day": 171.7,
       "n_sessions": 196,
       "n_live_points": 3169,
@@ -8221,10 +8221,10 @@
       "name_en": "Akane Lize",
       "unit": "UNIVERSE",
       "start_kst": "2026-12-09 00:04",
-      "observed_min": 155.7,
-      "n_points": 16,
+      "observed_min": 166.1,
+      "n_points": 17,
       "peak_ccu": 5013,
-      "avg_ccu": 4326,
+      "avg_ccu": 4365,
       "title": "[마르코프] 생존규칙1번 쫄보같이 행동하기. 2번 1번을 지키기",
       "category": "마인크래프트"
     },
@@ -31068,6 +31068,10 @@
         [
           "2026-12-09 02:40",
           5013
+        ],
+        [
+          "2026-12-09 02:50",
+          4978
         ]
       ]
     },

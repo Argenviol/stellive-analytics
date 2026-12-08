@@ -26,6 +26,16 @@ on:
         description: "dcinside 기준일 (YYYY-MM-DD, 비우면 2026-10-14)"
         required: false
         default: "2026-10-14"
+      gallery:
+        description: "dcinside 갤러리 (all·stellive·vtubersnipe·virtual_streamer)"
+        required: false
+        default: all
+        type: choice
+        options: [all, stellive, vtubersnipe, virtual_streamer]
+      until:
+        description: "dcinside 끝 날짜 (YYYY-MM-DD, 비우면 오늘까지 — 이미 받은 최근 구간을 건너뛸 때)"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -42,9 +52,9 @@ jobs:
       run:
         working-directory: youtube_analyze_all
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
           cache: pip
@@ -58,6 +68,8 @@ jobs:
         env:
           TASK: ${{ github.event_name == 'workflow_dispatch' && inputs.task || 'weekly' }}
           SINCE_INPUT: ${{ inputs.since }}
+          UNTIL_INPUT: ${{ inputs.until }}
+          GALLERY_INPUT: ${{ inputs.gallery }}
         run: |
           case "$TASK" in
             weekly)
@@ -70,8 +82,12 @@ jobs:
               SINCE="${SINCE_INPUT:-2026-10-14}"
               # 형식을 확인한다 — 입력값을 셸에 그대로 넘기지 않는다.
               echo "$SINCE" | grep -Eq '^[0-9]{4}-[0-9]{2}-[0-9]{2}$' || { echo "since 형식 오류: $SINCE"; exit 1; }
-              for g in stellive vtubersnipe virtual_streamer; do
-                python collect/dcinside.py --gallery "$g" --since "$SINCE"
+              UNTIL="${UNTIL_INPUT:-}"
+              [ -z "$UNTIL" ] || echo "$UNTIL" | grep -Eq '^[0-9]{4}-[0-9]{2}-[0-9]{2}$' || { echo "until 형식 오류: $UNTIL"; exit 1; }
+              GALS="stellive vtubersnipe virtual_streamer"
+              case "${GALLERY_INPUT:-all}" in all) ;; stellive|vtubersnipe|virtual_streamer) GALS="$GALLERY_INPUT" ;; *) echo "gallery 오류"; exit 1 ;; esac
+              for g in $GALS; do
+                python collect/dcinside.py --gallery "$g" --since "$SINCE" ${UNTIL:+--until "$UNTIL"}
               done
               ;;
             chat-abyss-debut) python collect/chzzk_chat.py --abyss-debut ;;

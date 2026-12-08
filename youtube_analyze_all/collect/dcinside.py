@@ -11,6 +11,7 @@
 
 산출: collect/data/dc_posts.csv  (gallery, no, posted_at, subject, title, views, recommends, comments)
 사용: python collect/dcinside.py --gallery stellive --since 2026-10-10
+      과거만 더 받기: python collect/dcinside.py --gallery stellive --since 2026-09-17 --until 2026-10-18
 """
 from __future__ import annotations
 
@@ -121,6 +122,7 @@ def main() -> int:
     ap.add_argument("--gallery", required=True, choices=list(GALLERIES))
     ap.add_argument("--since", required=True, help="YYYY-MM-DD 이후 글")
     ap.add_argument("--first-page", type=int, default=1, help="이 페이지(최신 쪽)부터 걷는다. 기본은 1")
+    ap.add_argument("--until", help="YYYY-MM-DD — 이 날 글이 있는 페이지부터 걷는다(이미 받은 최근 구간을 건너뛰고 과거만 받을 때)")
     a = ap.parse_args()
 
     s = requests.Session()
@@ -128,6 +130,8 @@ def main() -> int:
     have = pd.read_csv(OUT) if OUT.exists() else pd.DataFrame(columns=COLS)
     seen = set(zip(have["gallery"], have["no"]))
     start = find_start_page(s, a.gallery, a.since)
+    if a.until:   # until 이후 글만 있는 페이지들은 이미 받았다 — 그 끝부터 걷는다
+        a.first_page = max(a.first_page, find_start_page(s, a.gallery, a.until))
     print(f"{a.gallery}: {a.since} 가 있는 마지막 페이지 ≈ {start}")
     new, empty = [], 0
     for page in range(a.first_page, start + 2):            # 최신 쪽에서 오래된 쪽으로 — 새 글이 밀어내도 중복만 생기고 빠지지 않는다

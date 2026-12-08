@@ -1,28 +1,28 @@
 {
   "meta": {
-    "fetched_at": "2026-12-08T20:15:46.567841+00:00",
-    "n_snapshots": 166346,
+    "fetched_at": "2026-12-08T20:26:08.367530+00:00",
+    "n_snapshots": 166361,
     "n_members": 15,
     "span": [
       "2026-08-12T05:55:39.176Z",
-      "2026-12-08T20:15:46.567841+00:00"
+      "2026-12-08T20:26:08.367530+00:00"
     ],
     "interval_min": 10,
     "source": "Chzzk 비공식 API (channels + polling live-status)",
     "note": "동시시청자는 소급 수집 불가. 이 파일은 계속 자라는 시계열이다."
   },
   "coverage": {
-    "n_snapshots": 152851,
-    "n_timepoints": 12777,
-    "span_hours": 2846.34,
-    "observed_hours": 2195.44,
+    "n_snapshots": 152865,
+    "n_timepoints": 12778,
+    "span_hours": 2846.51,
+    "observed_hours": 2195.61,
     "coverage_ratio": 0.771,
     "largest_gap_hours": 21.81,
-    "n_live_rows": 33891,
+    "n_live_rows": 33892,
     "members": 14,
     "members_tracked": 14,
     "first": "2026-08-12T05:55:39.176000+00:00",
-    "last": "2026-12-08T20:15:46.567841+00:00"
+    "last": "2026-12-08T20:26:08.367530+00:00"
   },
   "enough_coverage": true,
   "members": [
@@ -31,64 +31,64 @@
       "name_ko": "토키노 메리",
       "name_en": "Tokino Mary",
       "unit": "ABYSS",
-      "followers": 190787,
-      "follower_delta": 149579,
-      "follower_per_day": 2684.3,
+      "followers": 190788,
+      "follower_delta": 149580,
+      "follower_per_day": 2684.0,
       "n_sessions": 50,
       "n_live_points": 1214,
       "peak_ccu": 79149,
       "avg_ccu": 11793,
-      "ccu_per_1k_followers": 414.86
+      "ccu_per_1k_followers": 414.85
     },
     {
       "rank": 2,
       "name_ko": "코가네 랑",
       "name_en": "Cogane Rang",
       "unit": "ABYSS",
-      "followers": 151331,
-      "follower_delta": 111163,
-      "follower_per_day": 1994.9,
+      "followers": 151332,
+      "follower_delta": 111164,
+      "follower_per_day": 1994.7,
       "n_sessions": 54,
       "n_live_points": 1557,
       "peak_ccu": 67950,
       "avg_ccu": 5648,
-      "ccu_per_1k_followers": 449.02
+      "ccu_per_1k_followers": 449.01
     },
     {
       "rank": 3,
       "name_ko": "시즈키 토아",
       "name_en": "Shizuki Toa",
       "unit": "ABYSS",
-      "followers": 151160,
-      "follower_delta": 111043,
-      "follower_per_day": 1992.8,
+      "followers": 151161,
+      "follower_delta": 111044,
+      "follower_per_day": 1992.5,
       "n_sessions": 51,
       "n_live_points": 1448,
       "peak_ccu": 62637,
       "avg_ccu": 6365,
-      "ccu_per_1k_followers": 414.38
+      "ccu_per_1k_followers": 414.37
     },
     {
       "rank": 4,
       "name_ko": "하나요 히요리",
       "name_en": "Hanayo Hiyori",
       "unit": "ABYSS",
-      "followers": 175459,
-      "follower_delta": 136301,
-      "follower_per_day": 2446.0,
+      "followers": 175461,
+      "follower_delta": 136303,
+      "follower_per_day": 2445.8,
       "n_sessions": 57,
       "n_live_points": 1410,
       "peak_ccu": 60712,
       "avg_ccu": 14596,
-      "ccu_per_1k_followers": 346.02
+      "ccu_per_1k_followers": 346.01
     },
     {
       "rank": 5,
       "name_ko": "사키하네 후야",
       "name_en": "Sakihane Huya",
       "unit": "EVERYS",
-      "followers": 186545,
-      "follower_delta": 29804,
+      "followers": 186546,
+      "follower_delta": 29805,
       "follower_per_day": 251.3,
       "n_sessions": 119,
       "n_live_points": 2162,
@@ -157,8 +157,8 @@
       "name_ko": "아오쿠모 린",
       "name_en": "Aokumo Rin",
       "unit": "CLICHE",
-      "followers": 248905,
-      "follower_delta": 29805,
+      "followers": 248906,
+      "follower_delta": 29806,
       "follower_per_day": 251.3,
       "n_sessions": 156,
       "n_live_points": 2409,
@@ -171,13 +171,13 @@
       "name_ko": "아카네 리제",
       "name_en": "Akane Lize",
       "unit": "UNIVERSE",
-      "followers": 283162,
-      "follower_delta": 30260,
-      "follower_per_day": 255.1,
+      "followers": 283168,
+      "follower_delta": 30266,
+      "follower_per_day": 255.2,
       "n_sessions": 138,
-      "n_live_points": 2181,
+      "n_live_points": 2182,
       "peak_ccu": 18587,
-      "avg_ccu": 3538,
+      "avg_ccu": 3539,
       "ccu_per_1k_followers": 65.64
     },
     {
@@ -8221,10 +8221,10 @@
       "name_en": "Akane Lize",
       "unit": "UNIVERSE",
       "start_kst": "2026-12-09 00:04",
-      "observed_min": 311.3,
-      "n_points": 31,
+      "observed_min": 321.7,
+      "n_points": 32,
       "peak_ccu": 5013,
-      "avg_ccu": 4441,
+      "avg_ccu": 4430,
       "title": "[마르코프] 생존규칙1번 쫄보같이 행동하기. 2번 1번을 지키기",
       "category": "마인크래프트"
     },
@@ -31128,6 +31128,10 @@
         [
           "2026-12-09 05:15",
           4499
+        ],
+        [
+          "2026-12-09 05:26",
+          4105
         ]
       ]
     },

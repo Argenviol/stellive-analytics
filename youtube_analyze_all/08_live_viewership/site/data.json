@@ -1,28 +1,28 @@
 {
   "meta": {
-    "fetched_at": "2026-12-09T19:02:27.920968+00:00",
-    "n_snapshots": 167321,
+    "fetched_at": "2026-12-09T19:12:52.861118+00:00",
+    "n_snapshots": 167336,
     "n_members": 15,
     "span": [
       "2026-08-12T05:55:39.176Z",
-      "2026-12-09T19:02:27.920968+00:00"
+      "2026-12-09T19:12:52.861118+00:00"
     ],
     "interval_min": 10,
     "source": "Chzzk 비공식 API (channels + polling live-status)",
     "note": "동시시청자는 소급 수집 불가. 이 파일은 계속 자라는 시계열이다."
   },
   "coverage": {
-    "n_snapshots": 153761,
-    "n_timepoints": 12842,
-    "span_hours": 2869.11,
-    "observed_hours": 2206.76,
+    "n_snapshots": 153775,
+    "n_timepoints": 12843,
+    "span_hours": 2869.29,
+    "observed_hours": 2206.93,
     "coverage_ratio": 0.769,
     "largest_gap_hours": 21.81,
-    "n_live_rows": 33992,
+    "n_live_rows": 33993,
     "members": 14,
     "members_tracked": 14,
     "first": "2026-08-12T05:55:39.176000+00:00",
-    "last": "2026-12-09T19:02:27.920968+00:00"
+    "last": "2026-12-09T19:12:52.861118+00:00"
   },
   "enough_coverage": true,
   "members": [
@@ -33,7 +33,7 @@
       "unit": "ABYSS",
       "followers": 191011,
       "follower_delta": 149803,
-      "follower_per_day": 2643.3,
+      "follower_per_day": 2643.0,
       "n_sessions": 50,
       "n_live_points": 1214,
       "peak_ccu": 79149,
@@ -47,7 +47,7 @@
       "unit": "ABYSS",
       "followers": 151479,
       "follower_delta": 111311,
-      "follower_per_day": 1964.1,
+      "follower_per_day": 1963.9,
       "n_sessions": 54,
       "n_live_points": 1557,
       "peak_ccu": 67950,
@@ -59,23 +59,23 @@
       "name_ko": "시즈키 토아",
       "name_en": "Shizuki Toa",
       "unit": "ABYSS",
-      "followers": 151473,
-      "follower_delta": 111356,
-      "follower_per_day": 1964.9,
+      "followers": 151476,
+      "follower_delta": 111359,
+      "follower_per_day": 1964.7,
       "n_sessions": 53,
-      "n_live_points": 1480,
+      "n_live_points": 1481,
       "peak_ccu": 62637,
-      "avg_ccu": 6307,
-      "ccu_per_1k_followers": 413.52
+      "avg_ccu": 6305,
+      "ccu_per_1k_followers": 413.51
     },
     {
       "rank": 4,
       "name_ko": "하나요 히요리",
       "name_en": "Hanayo Hiyori",
       "unit": "ABYSS",
-      "followers": 175980,
-      "follower_delta": 136822,
-      "follower_per_day": 2414.3,
+      "followers": 175982,
+      "follower_delta": 136824,
+      "follower_per_day": 2414.0,
       "n_sessions": 58,
       "n_live_points": 1431,
       "peak_ccu": 60712,
@@ -87,8 +87,8 @@
       "name_ko": "사키하네 후야",
       "name_en": "Sakihane Huya",
       "unit": "EVERYS",
-      "followers": 186680,
-      "follower_delta": 29939,
+      "followers": 186681,
+      "follower_delta": 29940,
       "follower_per_day": 250.4,
       "n_sessions": 120,
       "n_live_points": 2173,
@@ -129,9 +129,9 @@
       "name_ko": "네네코 마시로",
       "name_en": "Neneko Mashiro",
       "unit": "UNIVERSE",
-      "followers": 234811,
-      "follower_delta": 24992,
-      "follower_per_day": 209.1,
+      "followers": 234810,
+      "follower_delta": 24991,
+      "follower_per_day": 209.0,
       "n_sessions": 160,
       "n_live_points": 2149,
       "peak_ccu": 28071,
@@ -10213,8 +10213,8 @@
       "name_en": "Shizuki Toa",
       "unit": "ABYSS",
       "start_kst": "2026-12-09 23:00",
-      "observed_min": 301.5,
-      "n_points": 30,
+      "observed_min": 311.9,
+      "n_points": 31,
       "peak_ccu": 4447,
       "avg_ccu": 3802,
       "title": "첫 미연시 러부딜리버리 !!!!",
@@ -126906,6 +126906,10 @@
         [
           "2026-12-10 04:02",
           3876
+        ],
+        [
+          "2026-12-10 04:12",
+          3792
         ]
       ]
     },

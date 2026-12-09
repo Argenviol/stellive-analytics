@@ -1,28 +1,28 @@
 {
   "meta": {
-    "fetched_at": "2026-12-09T18:41:39.960042+00:00",
-    "n_snapshots": 167291,
+    "fetched_at": "2026-12-09T18:52:03.399610+00:00",
+    "n_snapshots": 167306,
     "n_members": 15,
     "span": [
       "2026-08-12T05:55:39.176Z",
-      "2026-12-09T18:41:39.960042+00:00"
+      "2026-12-09T18:52:03.399610+00:00"
     ],
     "interval_min": 10,
     "source": "Chzzk 비공식 API (channels + polling live-status)",
     "note": "동시시청자는 소급 수집 불가. 이 파일은 계속 자라는 시계열이다."
   },
   "coverage": {
-    "n_snapshots": 153733,
-    "n_timepoints": 12840,
-    "span_hours": 2868.77,
-    "observed_hours": 2206.41,
+    "n_snapshots": 153747,
+    "n_timepoints": 12841,
+    "span_hours": 2868.94,
+    "observed_hours": 2206.58,
     "coverage_ratio": 0.769,
     "largest_gap_hours": 21.81,
-    "n_live_rows": 33990,
+    "n_live_rows": 33991,
     "members": 14,
     "members_tracked": 14,
     "first": "2026-08-12T05:55:39.176000+00:00",
-    "last": "2026-12-09T18:41:39.960042+00:00"
+    "last": "2026-12-09T18:52:03.399610+00:00"
   },
   "enough_coverage": true,
   "members": [
@@ -31,9 +31,9 @@
       "name_ko": "토키노 메리",
       "name_en": "Tokino Mary",
       "unit": "ABYSS",
-      "followers": 191009,
-      "follower_delta": 149801,
-      "follower_per_day": 2644.0,
+      "followers": 191010,
+      "follower_delta": 149802,
+      "follower_per_day": 2643.6,
       "n_sessions": 50,
       "n_live_points": 1214,
       "peak_ccu": 79149,
@@ -45,9 +45,9 @@
       "name_ko": "코가네 랑",
       "name_en": "Cogane Rang",
       "unit": "ABYSS",
-      "followers": 151477,
-      "follower_delta": 111309,
-      "follower_per_day": 1964.6,
+      "followers": 151478,
+      "follower_delta": 111310,
+      "follower_per_day": 1964.4,
       "n_sessions": 54,
       "n_live_points": 1557,
       "peak_ccu": 67950,
@@ -59,23 +59,23 @@
       "name_ko": "시즈키 토아",
       "name_en": "Shizuki Toa",
       "unit": "ABYSS",
-      "followers": 151466,
-      "follower_delta": 111349,
-      "follower_per_day": 1965.3,
+      "followers": 151470,
+      "follower_delta": 111353,
+      "follower_per_day": 1965.1,
       "n_sessions": 53,
-      "n_live_points": 1478,
+      "n_live_points": 1479,
       "peak_ccu": 62637,
-      "avg_ccu": 6310,
-      "ccu_per_1k_followers": 413.54
+      "avg_ccu": 6308,
+      "ccu_per_1k_followers": 413.53
     },
     {
       "rank": 4,
       "name_ko": "하나요 히요리",
       "name_en": "Hanayo Hiyori",
       "unit": "ABYSS",
-      "followers": 175976,
-      "follower_delta": 136818,
-      "follower_per_day": 2414.8,
+      "followers": 175978,
+      "follower_delta": 136820,
+      "follower_per_day": 2414.5,
       "n_sessions": 58,
       "n_live_points": 1431,
       "peak_ccu": 60712,
@@ -101,22 +101,22 @@
       "name_ko": "아라하시 타비",
       "name_en": "Arahashi Tabi",
       "unit": "UNIVERSE",
-      "followers": 285318,
-      "follower_delta": 29992,
+      "followers": 285319,
+      "follower_delta": 29993,
       "follower_per_day": 250.9,
       "n_sessions": 188,
       "n_live_points": 3593,
       "peak_ccu": 38237,
       "avg_ccu": 5247,
-      "ccu_per_1k_followers": 134.02
+      "ccu_per_1k_followers": 134.01
     },
     {
       "rank": 7,
       "name_ko": "유즈하 리코",
       "name_en": "Yuzuha Riko",
       "unit": "CLICHE",
-      "followers": 240754,
-      "follower_delta": 31419,
+      "followers": 240756,
+      "follower_delta": 31421,
       "follower_per_day": 262.9,
       "n_sessions": 183,
       "n_live_points": 3429,
@@ -129,8 +129,8 @@
       "name_ko": "네네코 마시로",
       "name_en": "Neneko Mashiro",
       "unit": "UNIVERSE",
-      "followers": 234810,
-      "follower_delta": 24991,
+      "followers": 234811,
+      "follower_delta": 24992,
       "follower_per_day": 209.1,
       "n_sessions": 160,
       "n_live_points": 2149,
@@ -159,7 +159,7 @@
       "unit": "CLICHE",
       "followers": 248990,
       "follower_delta": 29890,
-      "follower_per_day": 250.1,
+      "follower_per_day": 250.0,
       "n_sessions": 156,
       "n_live_points": 2409,
       "peak_ccu": 23247,
@@ -171,8 +171,8 @@
       "name_ko": "아카네 리제",
       "name_en": "Akane Lize",
       "unit": "UNIVERSE",
-      "followers": 283261,
-      "follower_delta": 30359,
+      "followers": 283263,
+      "follower_delta": 30361,
       "follower_per_day": 254.0,
       "n_sessions": 138,
       "n_live_points": 2182,
@@ -185,8 +185,8 @@
       "name_ko": "텐코 시부키",
       "name_en": "Tenko Shibuki",
       "unit": "CLICHE",
-      "followers": 268210,
-      "follower_delta": 27093,
+      "followers": 268212,
+      "follower_delta": 27095,
       "follower_per_day": 226.7,
       "n_sessions": 171,
       "n_live_points": 3257,
@@ -199,14 +199,14 @@
       "name_ko": "시라유키 히나",
       "name_en": "Shirayuki Hina",
       "unit": "UNIVERSE",
-      "followers": 257293,
-      "follower_delta": 20445,
+      "followers": 257294,
+      "follower_delta": 20446,
       "follower_per_day": 171.0,
       "n_sessions": 197,
       "n_live_points": 3189,
       "peak_ccu": 13185,
       "avg_ccu": 3298,
-      "ccu_per_1k_followers": 51.25
+      "ccu_per_1k_followers": 51.24
     },
     {
       "rank": 14,
@@ -10209,6 +10209,18 @@
       "category": "talk"
     },
     {
+      "name_ko": "시즈키 토아",
+      "name_en": "Shizuki Toa",
+      "unit": "ABYSS",
+      "start_kst": "2026-12-09 23:00",
+      "observed_min": 291.1,
+      "n_points": 29,
+      "peak_ccu": 4447,
+      "avg_ccu": 3799,
+      "title": "첫 미연시 러부딜리버리 !!!!",
+      "category": "러브 딜리버리"
+    },
+    {
       "name_ko": "사키하네 후야",
       "name_en": "Sakihane Huya",
       "unit": "EVERYS",
@@ -10255,18 +10267,6 @@
       "avg_ccu": 3505,
       "title": "부활!",
       "category": "talk"
-    },
-    {
-      "name_ko": "시즈키 토아",
-      "name_en": "Shizuki Toa",
-      "unit": "ABYSS",
-      "start_kst": "2026-12-09 23:00",
-      "observed_min": 280.7,
-      "n_points": 28,
-      "peak_ccu": 4434,
-      "avg_ccu": 3776,
-      "title": "첫 미연시 러부딜리버리 !!!!",
-      "category": "러브 딜리버리"
     },
     {
       "name_ko": "아오쿠모 린",
@@ -126898,6 +126898,10 @@
         [
           "2026-12-10 03:41",
           4433
+        ],
+        [
+          "2026-12-10 03:52",
+          4447
         ]
       ]
     },

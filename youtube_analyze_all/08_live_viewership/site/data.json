@@ -1,28 +1,28 @@
 {
   "meta": {
-    "fetched_at": "2026-12-09T19:12:52.861118+00:00",
-    "n_snapshots": 167336,
+    "fetched_at": "2026-12-09T19:23:16.925449+00:00",
+    "n_snapshots": 167351,
     "n_members": 15,
     "span": [
       "2026-08-12T05:55:39.176Z",
-      "2026-12-09T19:12:52.861118+00:00"
+      "2026-12-09T19:23:16.925449+00:00"
     ],
     "interval_min": 10,
     "source": "Chzzk 비공식 API (channels + polling live-status)",
     "note": "동시시청자는 소급 수집 불가. 이 파일은 계속 자라는 시계열이다."
   },
   "coverage": {
-    "n_snapshots": 153775,
-    "n_timepoints": 12843,
-    "span_hours": 2869.29,
-    "observed_hours": 2206.93,
+    "n_snapshots": 153789,
+    "n_timepoints": 12844,
+    "span_hours": 2869.46,
+    "observed_hours": 2207.1,
     "coverage_ratio": 0.769,
     "largest_gap_hours": 21.81,
-    "n_live_rows": 33993,
+    "n_live_rows": 33994,
     "members": 14,
     "members_tracked": 14,
     "first": "2026-08-12T05:55:39.176000+00:00",
-    "last": "2026-12-09T19:12:52.861118+00:00"
+    "last": "2026-12-09T19:23:16.925449+00:00"
   },
   "enough_coverage": true,
   "members": [
@@ -31,9 +31,9 @@
       "name_ko": "토키노 메리",
       "name_en": "Tokino Mary",
       "unit": "ABYSS",
-      "followers": 191011,
-      "follower_delta": 149803,
-      "follower_per_day": 2643.0,
+      "followers": 191012,
+      "follower_delta": 149804,
+      "follower_per_day": 2642.7,
       "n_sessions": 50,
       "n_live_points": 1214,
       "peak_ccu": 79149,
@@ -45,27 +45,27 @@
       "name_ko": "코가네 랑",
       "name_en": "Cogane Rang",
       "unit": "ABYSS",
-      "followers": 151479,
-      "follower_delta": 111311,
-      "follower_per_day": 1963.9,
+      "followers": 151480,
+      "follower_delta": 111312,
+      "follower_per_day": 1963.6,
       "n_sessions": 54,
       "n_live_points": 1557,
       "peak_ccu": 67950,
       "avg_ccu": 5648,
-      "ccu_per_1k_followers": 448.58
+      "ccu_per_1k_followers": 448.57
     },
     {
       "rank": 3,
       "name_ko": "시즈키 토아",
       "name_en": "Shizuki Toa",
       "unit": "ABYSS",
-      "followers": 151476,
-      "follower_delta": 111359,
-      "follower_per_day": 1964.7,
+      "followers": 151477,
+      "follower_delta": 111360,
+      "follower_per_day": 1964.5,
       "n_sessions": 53,
-      "n_live_points": 1481,
+      "n_live_points": 1482,
       "peak_ccu": 62637,
-      "avg_ccu": 6305,
+      "avg_ccu": 6303,
       "ccu_per_1k_followers": 413.51
     },
     {
@@ -75,7 +75,7 @@
       "unit": "ABYSS",
       "followers": 175982,
       "follower_delta": 136824,
-      "follower_per_day": 2414.0,
+      "follower_per_day": 2413.7,
       "n_sessions": 58,
       "n_live_points": 1431,
       "peak_ccu": 60712,
@@ -115,8 +115,8 @@
       "name_ko": "유즈하 리코",
       "name_en": "Yuzuha Riko",
       "unit": "CLICHE",
-      "followers": 240756,
-      "follower_delta": 31421,
+      "followers": 240757,
+      "follower_delta": 31422,
       "follower_per_day": 262.8,
       "n_sessions": 183,
       "n_live_points": 3429,
@@ -145,7 +145,7 @@
       "unit": "CLICHE",
       "followers": 242235,
       "follower_delta": 34809,
-      "follower_per_day": 291.2,
+      "follower_per_day": 291.1,
       "n_sessions": 159,
       "n_live_points": 2763,
       "peak_ccu": 24385,
@@ -173,7 +173,7 @@
       "unit": "UNIVERSE",
       "followers": 283263,
       "follower_delta": 30361,
-      "follower_per_day": 254.0,
+      "follower_per_day": 253.9,
       "n_sessions": 138,
       "n_live_points": 2182,
       "peak_ccu": 18587,
@@ -10213,10 +10213,10 @@
       "name_en": "Shizuki Toa",
       "unit": "ABYSS",
       "start_kst": "2026-12-09 23:00",
-      "observed_min": 311.9,
-      "n_points": 31,
+      "observed_min": 322.3,
+      "n_points": 32,
       "peak_ccu": 4447,
-      "avg_ccu": 3802,
+      "avg_ccu": 3792,
       "title": "첫 미연시 러부딜리버리 !!!!",
       "category": "러브 딜리버리"
     },
@@ -126910,6 +126910,10 @@
         [
           "2026-12-10 04:12",
           3792
+        ],
+        [
+          "2026-12-10 04:23",
+          3509
         ]
       ]
     },

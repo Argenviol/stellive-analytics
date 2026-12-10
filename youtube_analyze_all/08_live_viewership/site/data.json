@@ -1,28 +1,28 @@
 {
   "meta": {
-    "fetched_at": "2026-12-10T22:25:45.389223+00:00",
-    "n_snapshots": 167936,
+    "fetched_at": "2026-12-10T22:36:10.114355+00:00",
+    "n_snapshots": 167951,
     "n_members": 15,
     "span": [
       "2026-08-12T05:55:39.176Z",
-      "2026-12-10T22:25:45.389223+00:00"
+      "2026-12-10T22:36:10.114355+00:00"
     ],
     "interval_min": 10,
     "source": "Chzzk 비공식 API (channels + polling live-status)",
     "note": "동시시청자는 소급 수집 불가. 이 파일은 계속 자라는 시계열이다."
   },
   "coverage": {
-    "n_snapshots": 154335,
-    "n_timepoints": 12883,
-    "span_hours": 2896.5,
-    "observed_hours": 2213.89,
+    "n_snapshots": 154349,
+    "n_timepoints": 12884,
+    "span_hours": 2896.68,
+    "observed_hours": 2214.06,
     "coverage_ratio": 0.764,
     "largest_gap_hours": 21.81,
     "n_live_rows": 34154,
     "members": 14,
     "members_tracked": 14,
     "first": "2026-08-12T05:55:39.176000+00:00",
-    "last": "2026-12-10T22:25:45.389223+00:00"
+    "last": "2026-12-10T22:36:10.114355+00:00"
   },
   "enough_coverage": true,
   "members": [
@@ -33,7 +33,7 @@
       "unit": "ABYSS",
       "followers": 191139,
       "follower_delta": 149931,
-      "follower_per_day": 2593.4,
+      "follower_per_day": 2593.0,
       "n_sessions": 50,
       "n_live_points": 1214,
       "peak_ccu": 79149,
@@ -47,7 +47,7 @@
       "unit": "ABYSS",
       "followers": 151642,
       "follower_delta": 111474,
-      "follower_per_day": 1928.2,
+      "follower_per_day": 1927.9,
       "n_sessions": 54,
       "n_live_points": 1557,
       "peak_ccu": 67950,
@@ -61,7 +61,7 @@
       "unit": "ABYSS",
       "followers": 151683,
       "follower_delta": 111566,
-      "follower_per_day": 1929.8,
+      "follower_per_day": 1929.5,
       "n_sessions": 54,
       "n_live_points": 1500,
       "peak_ccu": 62637,
@@ -75,7 +75,7 @@
       "unit": "ABYSS",
       "followers": 176448,
       "follower_delta": 137290,
-      "follower_per_day": 2374.7,
+      "follower_per_day": 2374.4,
       "n_sessions": 59,
       "n_live_points": 1432,
       "peak_ccu": 60712,

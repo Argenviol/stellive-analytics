@@ -1,28 +1,28 @@
 {
   "meta": {
-    "fetched_at": "2026-12-11T01:12:09.221124+00:00",
-    "n_snapshots": 168176,
+    "fetched_at": "2026-12-11T01:22:32.943834+00:00",
+    "n_snapshots": 168191,
     "n_members": 15,
     "span": [
       "2026-08-12T05:55:39.176Z",
-      "2026-12-11T01:12:09.221124+00:00"
+      "2026-12-11T01:22:32.943834+00:00"
     ],
     "interval_min": 10,
     "source": "Chzzk 비공식 API (channels + polling live-status)",
     "note": "동시시청자는 소급 수집 불가. 이 파일은 계속 자라는 시계열이다."
   },
   "coverage": {
-    "n_snapshots": 154559,
-    "n_timepoints": 12899,
-    "span_hours": 2899.28,
-    "observed_hours": 2216.68,
+    "n_snapshots": 154573,
+    "n_timepoints": 12900,
+    "span_hours": 2899.45,
+    "observed_hours": 2216.85,
     "coverage_ratio": 0.765,
     "largest_gap_hours": 21.81,
     "n_live_rows": 34154,
     "members": 14,
     "members_tracked": 14,
     "first": "2026-08-12T05:55:39.176000+00:00",
-    "last": "2026-12-11T01:12:09.221124+00:00"
+    "last": "2026-12-11T01:22:32.943834+00:00"
   },
   "enough_coverage": true,
   "members": [
@@ -31,14 +31,14 @@
       "name_ko": "토키노 메리",
       "name_en": "Tokino Mary",
       "unit": "ABYSS",
-      "followers": 191141,
-      "follower_delta": 149933,
-      "follower_per_day": 2588.2,
+      "followers": 191142,
+      "follower_delta": 149934,
+      "follower_per_day": 2587.9,
       "n_sessions": 50,
       "n_live_points": 1214,
       "peak_ccu": 79149,
       "avg_ccu": 11793,
-      "ccu_per_1k_followers": 414.09
+      "ccu_per_1k_followers": 414.08
     },
     {
       "rank": 2,
@@ -47,7 +47,7 @@
       "unit": "ABYSS",
       "followers": 151644,
       "follower_delta": 111476,
-      "follower_per_day": 1924.4,
+      "follower_per_day": 1924.1,
       "n_sessions": 54,
       "n_live_points": 1557,
       "peak_ccu": 67950,
@@ -61,7 +61,7 @@
       "unit": "ABYSS",
       "followers": 151688,
       "follower_delta": 111571,
-      "follower_per_day": 1926.0,
+      "follower_per_day": 1925.8,
       "n_sessions": 54,
       "n_live_points": 1500,
       "peak_ccu": 62637,
@@ -73,9 +73,9 @@
       "name_ko": "하나요 히요리",
       "name_en": "Hanayo Hiyori",
       "unit": "ABYSS",
-      "followers": 176459,
-      "follower_delta": 137301,
-      "follower_per_day": 2370.2,
+      "followers": 176458,
+      "follower_delta": 137300,
+      "follower_per_day": 2369.8,
       "n_sessions": 59,
       "n_live_points": 1432,
       "peak_ccu": 60712,
@@ -145,7 +145,7 @@
       "unit": "CLICHE",
       "followers": 242358,
       "follower_delta": 34932,
-      "follower_per_day": 289.2,
+      "follower_per_day": 289.1,
       "n_sessions": 160,
       "n_live_points": 2791,
       "peak_ccu": 24385,

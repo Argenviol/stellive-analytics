@@ -1,28 +1,28 @@
 {
   "meta": {
-    "fetched_at": "2026-12-10T23:59:22.411955+00:00",
-    "n_snapshots": 168071,
+    "fetched_at": "2026-12-11T00:09:46.934561+00:00",
+    "n_snapshots": 168086,
     "n_members": 15,
     "span": [
       "2026-08-12T05:55:39.176Z",
-      "2026-12-10T23:59:22.411955+00:00"
+      "2026-12-11T00:09:46.934561+00:00"
     ],
     "interval_min": 10,
     "source": "Chzzk 비공식 API (channels + polling live-status)",
     "note": "동시시청자는 소급 수집 불가. 이 파일은 계속 자라는 시계열이다."
   },
   "coverage": {
-    "n_snapshots": 154461,
-    "n_timepoints": 12892,
-    "span_hours": 2898.06,
-    "observed_hours": 2215.46,
+    "n_snapshots": 154475,
+    "n_timepoints": 12893,
+    "span_hours": 2898.24,
+    "observed_hours": 2215.64,
     "coverage_ratio": 0.764,
     "largest_gap_hours": 21.81,
     "n_live_rows": 34154,
     "members": 14,
     "members_tracked": 14,
     "first": "2026-08-12T05:55:39.176000+00:00",
-    "last": "2026-12-10T23:59:22.411955+00:00"
+    "last": "2026-12-11T00:09:46.934561+00:00"
   },
   "enough_coverage": true,
   "members": [
@@ -33,7 +33,7 @@
       "unit": "ABYSS",
       "followers": 191139,
       "follower_delta": 149931,
-      "follower_per_day": 2590.4,
+      "follower_per_day": 2590.1,
       "n_sessions": 50,
       "n_live_points": 1214,
       "peak_ccu": 79149,
@@ -47,7 +47,7 @@
       "unit": "ABYSS",
       "followers": 151644,
       "follower_delta": 111476,
-      "follower_per_day": 1926.0,
+      "follower_per_day": 1925.8,
       "n_sessions": 54,
       "n_live_points": 1557,
       "peak_ccu": 67950,
@@ -61,7 +61,7 @@
       "unit": "ABYSS",
       "followers": 151685,
       "follower_delta": 111568,
-      "follower_per_day": 1927.6,
+      "follower_per_day": 1927.4,
       "n_sessions": 54,
       "n_live_points": 1500,
       "peak_ccu": 62637,
@@ -75,7 +75,7 @@
       "unit": "ABYSS",
       "followers": 176451,
       "follower_delta": 137293,
-      "follower_per_day": 2372.1,
+      "follower_per_day": 2371.8,
       "n_sessions": 59,
       "n_live_points": 1432,
       "peak_ccu": 60712,
@@ -145,7 +145,7 @@
       "unit": "CLICHE",
       "followers": 242354,
       "follower_delta": 34928,
-      "follower_per_day": 289.3,
+      "follower_per_day": 289.2,
       "n_sessions": 160,
       "n_live_points": 2791,
       "peak_ccu": 24385,

@@ -1,28 +1,28 @@
 {
   "meta": {
-    "fetched_at": "2026-12-12T07:09:30.976054+00:00",
-    "n_snapshots": 169061,
+    "fetched_at": "2026-12-12T07:19:51.445614+00:00",
+    "n_snapshots": 169076,
     "n_members": 15,
     "span": [
       "2026-08-12T05:55:39.176Z",
-      "2026-12-12T07:09:30.976054+00:00"
+      "2026-12-12T07:19:51.445614+00:00"
     ],
     "interval_min": 10,
     "source": "Chzzk 비공식 API (channels + polling live-status)",
     "note": "동시시청자는 소급 수집 불가. 이 파일은 계속 자라는 시계열이다."
   },
   "coverage": {
-    "n_snapshots": 155385,
-    "n_timepoints": 12958,
-    "span_hours": 2929.23,
-    "observed_hours": 2226.99,
+    "n_snapshots": 155399,
+    "n_timepoints": 12959,
+    "span_hours": 2929.4,
+    "observed_hours": 2227.17,
     "coverage_ratio": 0.76,
     "largest_gap_hours": 21.81,
-    "n_live_rows": 34395,
+    "n_live_rows": 34399,
     "members": 14,
     "members_tracked": 14,
     "first": "2026-08-12T05:55:39.176000+00:00",
-    "last": "2026-12-12T07:09:30.976054+00:00"
+    "last": "2026-12-12T07:19:51.445614+00:00"
   },
   "enough_coverage": true,
   "members": [
@@ -31,78 +31,78 @@
       "name_ko": "토키노 메리",
       "name_en": "Tokino Mary",
       "unit": "ABYSS",
-      "followers": 191398,
-      "follower_delta": 150190,
-      "follower_per_day": 2538.0,
+      "followers": 191402,
+      "follower_delta": 150194,
+      "follower_per_day": 2537.7,
       "n_sessions": 51,
       "n_live_points": 1223,
       "peak_ccu": 79149,
       "avg_ccu": 11768,
-      "ccu_per_1k_followers": 413.53
+      "ccu_per_1k_followers": 413.52
     },
     {
       "rank": 2,
       "name_ko": "코가네 랑",
       "name_en": "Cogane Rang",
       "unit": "ABYSS",
-      "followers": 151897,
-      "follower_delta": 111729,
-      "follower_per_day": 1888.0,
+      "followers": 151900,
+      "follower_delta": 111732,
+      "follower_per_day": 1887.9,
       "n_sessions": 55,
       "n_live_points": 1590,
       "peak_ccu": 67950,
       "avg_ccu": 5590,
-      "ccu_per_1k_followers": 447.34
+      "ccu_per_1k_followers": 447.33
     },
     {
       "rank": 3,
       "name_ko": "시즈키 토아",
       "name_en": "Shizuki Toa",
       "unit": "ABYSS",
-      "followers": 151852,
-      "follower_delta": 111735,
+      "followers": 151861,
+      "follower_delta": 111744,
       "follower_per_day": 1888.1,
       "n_sessions": 55,
-      "n_live_points": 1505,
+      "n_live_points": 1506,
       "peak_ccu": 62637,
-      "avg_ccu": 6270,
-      "ccu_per_1k_followers": 412.49
+      "avg_ccu": 6269,
+      "ccu_per_1k_followers": 412.46
     },
     {
       "rank": 4,
       "name_ko": "하나요 히요리",
       "name_en": "Hanayo Hiyori",
       "unit": "ABYSS",
-      "followers": 176916,
-      "follower_delta": 137758,
-      "follower_per_day": 2327.9,
+      "followers": 176921,
+      "follower_delta": 137763,
+      "follower_per_day": 2327.7,
       "n_sessions": 60,
       "n_live_points": 1460,
       "peak_ccu": 60712,
       "avg_ccu": 14481,
-      "ccu_per_1k_followers": 343.17
+      "ccu_per_1k_followers": 343.16
     },
     {
       "rank": 5,
       "name_ko": "사키하네 후야",
       "name_en": "Sakihane Huya",
       "unit": "EVERYS",
-      "followers": 187101,
-      "follower_delta": 30360,
+      "followers": 187104,
+      "follower_delta": 30363,
       "follower_per_day": 248.8,
       "n_sessions": 123,
-      "n_live_points": 2225,
+      "n_live_points": 2226,
       "peak_ccu": 38402,
       "avg_ccu": 2417,
-      "ccu_per_1k_followers": 205.25
+      "ccu_per_1k_followers": 205.24
     },
     {
       "rank": 6,
       "name_ko": "아라하시 타비",
       "name_en": "Arahashi Tabi",
       "unit": "UNIVERSE",
-      "followers": 285558,
-      "follower_delta": 30232,
+      "followers": 285559,
+      "follower_delta": 30233,
       "follower_per_day": 247.7,
       "n_sessions": 189,
       "n_live_points": 3613,
@@ -115,22 +115,22 @@
       "name_ko": "유즈하 리코",
       "name_en": "Yuzuha Riko",
       "unit": "CLICHE",
-      "followers": 241127,
-      "follower_delta": 31792,
-      "follower_per_day": 260.5,
+      "followers": 241148,
+      "follower_delta": 31813,
+      "follower_per_day": 260.6,
       "n_sessions": 186,
-      "n_live_points": 3484,
+      "n_live_points": 3485,
       "peak_ccu": 33491,
-      "avg_ccu": 3337,
-      "ccu_per_1k_followers": 138.89
+      "avg_ccu": 3339,
+      "ccu_per_1k_followers": 138.88
     },
     {
       "rank": 8,
       "name_ko": "네네코 마시로",
       "name_en": "Neneko Mashiro",
       "unit": "UNIVERSE",
-      "followers": 234998,
-      "follower_delta": 25179,
+      "followers": 235001,
+      "follower_delta": 25182,
       "follower_per_day": 206.3,
       "n_sessions": 161,
       "n_live_points": 2168,
@@ -143,8 +143,8 @@
       "name_ko": "하나코 나나",
       "name_en": "Hanako Nana",
       "unit": "CLICHE",
-      "followers": 242508,
-      "follower_delta": 35082,
+      "followers": 242510,
+      "follower_delta": 35084,
       "follower_per_day": 287.4,
       "n_sessions": 160,
       "n_live_points": 2791,
@@ -157,9 +157,9 @@
       "name_ko": "아오쿠모 린",
       "name_en": "Aokumo Rin",
       "unit": "CLICHE",
-      "followers": 249213,
-      "follower_delta": 30113,
-      "follower_per_day": 246.7,
+      "followers": 249219,
+      "follower_delta": 30119,
+      "follower_per_day": 246.8,
       "n_sessions": 157,
       "n_live_points": 2442,
       "peak_ccu": 23247,
@@ -171,8 +171,8 @@
       "name_ko": "아카네 리제",
       "name_en": "Akane Lize",
       "unit": "UNIVERSE",
-      "followers": 283551,
-      "follower_delta": 30649,
+      "followers": 283552,
+      "follower_delta": 30650,
       "follower_per_day": 251.1,
       "n_sessions": 139,
       "n_live_points": 2207,
@@ -185,9 +185,9 @@
       "name_ko": "텐코 시부키",
       "name_en": "Tenko Shibuki",
       "unit": "CLICHE",
-      "followers": 268524,
-      "follower_delta": 27407,
-      "follower_per_day": 224.6,
+      "followers": 268525,
+      "follower_delta": 27408,
+      "follower_per_day": 224.5,
       "n_sessions": 173,
       "n_live_points": 3308,
       "peak_ccu": 15159,
@@ -199,8 +199,8 @@
       "name_ko": "시라유키 히나",
       "name_en": "Shirayuki Hina",
       "unit": "UNIVERSE",
-      "followers": 257424,
-      "follower_delta": 20576,
+      "followers": 257428,
+      "follower_delta": 20580,
       "follower_per_day": 168.6,
       "n_sessions": 197,
       "n_live_points": 3189,
@@ -213,13 +213,13 @@
       "name_ko": "아야츠노 유니",
       "name_en": "Ayatsuno Yuni",
       "unit": "EVERYS",
-      "followers": 327462,
-      "follower_delta": 25542,
+      "followers": 327466,
+      "follower_delta": 25546,
       "follower_per_day": 209.3,
       "n_sessions": 170,
-      "n_live_points": 3190,
+      "n_live_points": 3191,
       "peak_ccu": 12362,
-      "avg_ccu": 3658,
+      "avg_ccu": 3657,
       "ccu_per_1k_followers": 37.75
     }
   ],
@@ -2757,6 +2757,18 @@
       "category": "Grand Theft Auto V"
     },
     {
+      "name_ko": "유즈하 리코",
+      "name_en": "Yuzuha Riko",
+      "unit": "CLICHE",
+      "start_kst": "2026-12-12 15:38",
+      "observed_min": 41.4,
+      "n_points": 5,
+      "peak_ccu": 8543,
+      "avg_ccu": 5160,
+      "title": "메이플스토리 윈터 쇼케이스 같이 보려고 왔어요!! 다시 킬때가 된건가",
+      "category": "talk"
+    },
+    {
       "name_ko": "토키노 메리",
       "name_en": "Tokino Mary",
       "unit": "ABYSS",
@@ -3201,18 +3213,6 @@
       "category": "언더테일"
     },
     {
-      "name_ko": "토키노 메리",
-      "name_en": "Tokino Mary",
-      "unit": "ABYSS",
-      "start_kst": "2026-11-21 01:39",
-      "observed_min": 72.7,
-      "n_points": 8,
-      "peak_ccu": 7746,
-      "avg_ccu": 7184,
-      "title": "스텔 마끼낑!!",
-      "category": "마인크래프트"
-    },
-    {
       "name_ko": "유즈하 리코",
       "name_en": "Yuzuha Riko",
       "unit": "CLICHE",
@@ -3223,6 +3223,18 @@
       "avg_ccu": 6800,
       "title": "로맨스 드라마 아줌마의 봉누도2 과몰입 클립보기",
       "category": "talk"
+    },
+    {
+      "name_ko": "토키노 메리",
+      "name_en": "Tokino Mary",
+      "unit": "ABYSS",
+      "start_kst": "2026-11-21 01:39",
+      "observed_min": 72.7,
+      "n_points": 8,
+      "peak_ccu": 7746,
+      "avg_ccu": 7184,
+      "title": "스텔 마끼낑!!",
+      "category": "마인크래프트"
     },
     {
       "name_ko": "아야츠노 유니",
@@ -3513,18 +3525,6 @@
       "category": "talk"
     },
     {
-      "name_ko": "시라유키 히나",
-      "name_en": "Shirayuki Hina",
-      "unit": "UNIVERSE",
-      "start_kst": "2026-08-22 04:16",
-      "observed_min": 0.0,
-      "n_points": 1,
-      "peak_ccu": 7472,
-      "avg_ccu": 7472,
-      "title": "히나입니댜",
-      "category": "더 게임 오브 시시포스"
-    },
-    {
       "name_ko": "유즈하 리코",
       "name_en": "Yuzuha Riko",
       "unit": "CLICHE",
@@ -3535,6 +3535,18 @@
       "avg_ccu": 3687,
       "title": "오늘 기자 면접 결과 나와요.. 같이 봐요",
       "category": "talk"
+    },
+    {
+      "name_ko": "시라유키 히나",
+      "name_en": "Shirayuki Hina",
+      "unit": "UNIVERSE",
+      "start_kst": "2026-08-22 04:16",
+      "observed_min": 0.0,
+      "n_points": 1,
+      "peak_ccu": 7472,
+      "avg_ccu": 7472,
+      "title": "히나입니댜",
+      "category": "더 게임 오브 시시포스"
     },
     {
       "name_ko": "시라유키 히나",
@@ -3679,18 +3691,6 @@
       "avg_ccu": 7405,
       "title": "추억의 애니(추억별로없음) OST 월드컵 하기",
       "category": "음악/노래"
-    },
-    {
-      "name_ko": "유즈하 리코",
-      "name_en": "Yuzuha Riko",
-      "unit": "CLICHE",
-      "start_kst": "2026-12-12 15:38",
-      "observed_min": 31.0,
-      "n_points": 4,
-      "peak_ccu": 7399,
-      "avg_ccu": 4315,
-      "title": "메이플스토리 윈터 쇼케이스 같이 보려고 왔어요!! 다시 킬때가 된건가",
-      "category": "talk"
     },
     {
       "name_ko": "텐코 시부키",
@@ -9673,10 +9673,10 @@
       "name_en": "Shizuki Toa",
       "unit": "ABYSS",
       "start_kst": "2026-12-12 15:28",
-      "observed_min": 41.4,
-      "n_points": 5,
+      "observed_min": 51.7,
+      "n_points": 6,
       "peak_ccu": 4670,
-      "avg_ccu": 3823,
+      "avg_ccu": 3910,
       "title": "안냥하세요",
       "category": "talk"
     },
@@ -20865,6 +20865,18 @@
       "category": "talk"
     },
     {
+      "name_ko": "사키하네 후야",
+      "name_en": "Sakihane Huya",
+      "unit": "EVERYS",
+      "start_kst": "2026-12-12 15:38",
+      "observed_min": 41.4,
+      "n_points": 5,
+      "peak_ccu": 2272,
+      "avg_ccu": 1663,
+      "title": "좀보이드가 질리는 방법 : 질릴 때 까지 한다.",
+      "category": "프로젝트 좀보이드"
+    },
+    {
       "name_ko": "유즈하 리코",
       "name_en": "Yuzuha Riko",
       "unit": "CLICHE",
@@ -20889,18 +20901,6 @@
       "category": "이터널 리턴"
     },
     {
-      "name_ko": "사키하네 후야",
-      "name_en": "Sakihane Huya",
-      "unit": "EVERYS",
-      "start_kst": "2026-08-17 22:48",
-      "observed_min": 0.0,
-      "n_points": 1,
-      "peak_ccu": 2267,
-      "avg_ccu": 2267,
-      "title": "자연산 용가리가 왔어",
-      "category": "talk"
-    },
-    {
       "name_ko": "아카네 리제",
       "name_en": "Akane Lize",
       "unit": "UNIVERSE",
@@ -20911,6 +20911,18 @@
       "avg_ccu": 2267,
       "title": "스텔데바데내전 으마무시한 살인마 등장",
       "category": "데드 바이 데이라이트"
+    },
+    {
+      "name_ko": "사키하네 후야",
+      "name_en": "Sakihane Huya",
+      "unit": "EVERYS",
+      "start_kst": "2026-08-17 22:48",
+      "observed_min": 0.0,
+      "n_points": 1,
+      "peak_ccu": 2267,
+      "avg_ccu": 2267,
+      "title": "자연산 용가리가 왔어",
+      "category": "talk"
     },
     {
       "name_ko": "아야츠노 유니",
@@ -21021,18 +21033,6 @@
       "category": "talk"
     },
     {
-      "name_ko": "시라유키 히나",
-      "name_en": "Shirayuki Hina",
-      "unit": "UNIVERSE",
-      "start_kst": "2026-08-16 19:57",
-      "observed_min": 0.0,
-      "n_points": 1,
-      "peak_ccu": 2208,
-      "avg_ccu": 2208,
-      "title": "7시 스텔+삐부 님 데바데 내전 스텔의 히구 출동",
-      "category": "데드 바이 데이라이트"
-    },
-    {
       "name_ko": "아카네 리제",
       "name_en": "Akane Lize",
       "unit": "UNIVERSE",
@@ -21042,6 +21042,18 @@
       "peak_ccu": 2208,
       "avg_ccu": 2208,
       "title": "스텔데바데내전 으마무시한 살인마 등장",
+      "category": "데드 바이 데이라이트"
+    },
+    {
+      "name_ko": "시라유키 히나",
+      "name_en": "Shirayuki Hina",
+      "unit": "UNIVERSE",
+      "start_kst": "2026-08-16 19:57",
+      "observed_min": 0.0,
+      "n_points": 1,
+      "peak_ccu": 2208,
+      "avg_ccu": 2208,
+      "title": "7시 스텔+삐부 님 데바데 내전 스텔의 히구 출동",
       "category": "데드 바이 데이라이트"
     },
     {
@@ -21273,18 +21285,6 @@
       "category": "테라리아"
     },
     {
-      "name_ko": "유즈하 리코",
-      "name_en": "Yuzuha Riko",
-      "unit": "CLICHE",
-      "start_kst": "2026-08-16 19:57",
-      "observed_min": 0.0,
-      "n_points": 1,
-      "peak_ccu": 2092,
-      "avg_ccu": 2092,
-      "title": "스텔라이브 데바데 내전 (w.삐부님)",
-      "category": "데드 바이 데이라이트"
-    },
-    {
       "name_ko": "사키하네 후야",
       "name_en": "Sakihane Huya",
       "unit": "EVERYS",
@@ -21295,6 +21295,18 @@
       "avg_ccu": 2015,
       "title": "일어나라...",
       "category": "로블록스"
+    },
+    {
+      "name_ko": "유즈하 리코",
+      "name_en": "Yuzuha Riko",
+      "unit": "CLICHE",
+      "start_kst": "2026-08-16 19:57",
+      "observed_min": 0.0,
+      "n_points": 1,
+      "peak_ccu": 2092,
+      "avg_ccu": 2092,
+      "title": "스텔라이브 데바데 내전 (w.삐부님)",
+      "category": "데드 바이 데이라이트"
     },
     {
       "name_ko": "아야츠노 유니",
@@ -21360,18 +21372,6 @@
       "name_ko": "시라유키 히나",
       "name_en": "Shirayuki Hina",
       "unit": "UNIVERSE",
-      "start_kst": "2026-08-16 18:31",
-      "observed_min": 25.4,
-      "n_points": 2,
-      "peak_ccu": 2079,
-      "avg_ccu": 2040,
-      "title": "7시 스텔+삐부 님 데바데 내전 스텔의 히구 출동",
-      "category": "데드 바이 데이라이트"
-    },
-    {
-      "name_ko": "시라유키 히나",
-      "name_en": "Shirayuki Hina",
-      "unit": "UNIVERSE",
       "start_kst": "2026-08-26 03:03",
       "observed_min": 0.0,
       "n_points": 1,
@@ -21379,6 +21379,18 @@
       "avg_ccu": 2079,
       "title": "안자는해둥이있나요",
       "category": "명조:워더링 웨이브"
+    },
+    {
+      "name_ko": "시라유키 히나",
+      "name_en": "Shirayuki Hina",
+      "unit": "UNIVERSE",
+      "start_kst": "2026-08-16 18:31",
+      "observed_min": 25.4,
+      "n_points": 2,
+      "peak_ccu": 2079,
+      "avg_ccu": 2040,
+      "title": "7시 스텔+삐부 님 데바데 내전 스텔의 히구 출동",
+      "category": "데드 바이 데이라이트"
     },
     {
       "name_ko": "사키하네 후야",
@@ -21391,18 +21403,6 @@
       "avg_ccu": 1625,
       "title": "마지막까지 힘내봐요 구해영 선생님🚑",
       "category": "Grand Theft Auto V"
-    },
-    {
-      "name_ko": "사키하네 후야",
-      "name_en": "Sakihane Huya",
-      "unit": "EVERYS",
-      "start_kst": "2026-12-12 15:38",
-      "observed_min": 31.0,
-      "n_points": 4,
-      "peak_ccu": 2073,
-      "avg_ccu": 1511,
-      "title": "좀보이드가 질리는 방법 : 질릴 때 까지 한다.",
-      "category": "프로젝트 좀보이드"
     },
     {
       "name_ko": "아오쿠모 린",
@@ -22365,6 +22365,18 @@
       "category": "이터널 리턴"
     },
     {
+      "name_ko": "아야츠노 유니",
+      "name_en": "Ayatsuno Yuni",
+      "unit": "EVERYS",
+      "start_kst": "2026-12-12 16:09",
+      "observed_min": 10.3,
+      "n_points": 2,
+      "peak_ccu": 1574,
+      "avg_ccu": 1337,
+      "title": "통나무 ,,,,, 갖고와 ,,,,,,,",
+      "category": "talk"
+    },
+    {
       "name_ko": "네네코 마시로",
       "name_en": "Neneko Mashiro",
       "unit": "UNIVERSE",
@@ -22566,18 +22578,6 @@
       "peak_ccu": 1229,
       "avg_ccu": 1229,
       "title": "꺼어어어엉ㅅ",
-      "category": "talk"
-    },
-    {
-      "name_ko": "아야츠노 유니",
-      "name_en": "Ayatsuno Yuni",
-      "unit": "EVERYS",
-      "start_kst": "2026-12-12 16:09",
-      "observed_min": 0.0,
-      "n_points": 1,
-      "peak_ccu": 1101,
-      "avg_ccu": 1101,
-      "title": "통나무 ,,,,, 갖고와 ,,,,,,,",
       "category": "talk"
     },
     {
@@ -68563,6 +68563,10 @@
         [
           "2026-12-12 16:09",
           1101
+        ],
+        [
+          "2026-12-12 16:19",
+          1574
         ]
       ]
     },
@@ -109524,6 +109528,10 @@
         [
           "2026-12-12 16:09",
           2073
+        ],
+        [
+          "2026-12-12 16:19",
+          2272
         ]
       ]
     },
@@ -128310,6 +128318,10 @@
         [
           "2026-12-12 16:09",
           4390
+        ],
+        [
+          "2026-12-12 16:19",
+          4345
         ]
       ]
     },
@@ -160385,6 +160397,10 @@
         [
           "2026-12-12 16:09",
           7399
+        ],
+        [
+          "2026-12-12 16:19",
+          8543
         ]
       ]
     }
